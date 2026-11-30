@@ -1,10 +1,9 @@
 ---
-isCurrent: true
-needsUpdating: false
+isCurrent: false
+needsUpdating: true
 ---
 Want to Study and earn competencies towards the Certificate III in Information Technology? [[Why Study the Certificate III in Information Technology Course|See this page]].
 
-7
 See [[Course|Course]] for details on the course
 
 > [!important]- Meeting Schedule
@@ -17,27 +16,26 @@ See [[Course|Course]] for details on the course
  
 # Semester 1 - Infrastructure
 
-[[Website Development Semester 1|Click here for details on the Project.]]
+[[Website Development Semester 1 - 2027-2028|Click here for details on the Project.]]
 
-![[Website Development Semester 1#Overview|Semester 1]]
+![[Website Development Semester 1 - 2027-2028#Overview|Semester 1]]
 
-![[Website Development Semester 1#Task 1.1 Competencies]]
+![[Website Development Semester 1 - 2027-2028#Task 1.1 Competencies]]
 
-![[Website Development Semester 1#Task 1.2 Competencies]]
+![[Website Development Semester 1 - 2027-2028#Task 1.2 Competencies]]
 
-![[Website Development Semester 1#Task 1.3 Competencies]]
+![[Website Development Semester 1 - 2027-2028#Task 1.3 Competencies]]
 
 # Semester 2 - Shopfront Website
 
 
-[[Website Development Semester 2|Click here for details on the Project.]]
+[[Website Development Semester 2 - 2027-2028|Click here for details on the Project.]]
 
-![[Website Development Semester 2#Overview]]
+![[Website Development Semester 2 - 2027-2028#Overview]]
 
-![[Website Development Semester 2#Task 2.1 Competencies]]
-![[Website Development Semester 2#Task 2.2 Competencies]]
-![[Website Development Semester 2#Task 2.3 Competencies]]
-7
+![[Website Development Semester 2 - 2027-2028#Task 2.1 Competencies]]
+![[Website Development Semester 2 - 2027-2028#Task 2.2 Competencies]]
+![[Website Development Semester 2 - 2027-2028#Task 2.3 Competencies]]
 
 
 > [!important]- ICT20120 Certificate II in Applied Digital Technologies EXIT POINT
@@ -56,15 +54,15 @@ See [[Course|Course]] for details on the course
 
 # Semester 3 - Group Practical Project
 
-[[Website Development Semester 3|Click here for details on the Project.]]
+[[Website Development Semester 3 - 2027-2028|Click here for details on the Project.]]
 
-![[Website Development Semester 3#Overview]]
+![[Website Development Semester 3 - 2027-2028#Overview]]
 
-![[Website Development Semester 3#Task 3.1 Competencies]]
+![[Website Development Semester 3 - 2027-2028#Task 3.1 Competencies]]
 
-![[Website Development Semester 3#Task 3.2 Competencies]]
+![[Website Development Semester 3 - 2027-2028#Task 3.2 Competencies]]
 
-![[Website Development Semester 3#Task 3.3 Competencies]]
+![[Website Development Semester 3 - 2027-2028#Task 3.3 Competencies]]
 
 
 # Semester 4
@@ -72,10 +70,10 @@ See [[Course|Course]] for details on the course
 > [!info] These competencies are only required when completing **ICT30120 Certificate II in Information Technology**. 
 > DO NOT complete if you are completing the Certificate II in Applied Digital Technologies.
 
-[[Website Development Semester 4|Click here for details on the Project.]]
+[[Website Development Semester 4 - 2027-2028|Click here for details on the Project.]]
 
-![[Website Development Semester 4#Overview]]
-![[Website Development Semester 4#Task 4.1 Competencies]]
+![[Website Development Semester 4 - 2027-2028#Overview]]
+![[Website Development Semester 4 - 2027-2028#Task 4.1 Competencies]]
 
 
 

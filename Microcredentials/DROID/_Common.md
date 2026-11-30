@@ -12,4 +12,14 @@ publish: false
 
 # Assessments 
 
+## DROID.1
+Installing and configuring an OS
 
+## DROID.2
+
+Programming fundamentals
+
+
+## DROID.3
+
+Creative thinking.
