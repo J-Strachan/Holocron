@@ -63,8 +63,7 @@ Before starting, ensure you have:
    * **Version:** Select **Ubuntu (64-bit)** (`Pop!_OS` is built directly on `Ubuntu`'s 64-bit architecture).
    * Tick **Skip Unattended Installation** so you can complete the `Pop!_OS` graphical installer manually.
 
-   > [!example] Screenshot Placeholder 3
-   > VirtualBox "Create Virtual Machine" window showing Name set to `Pop!_OS`, ISO Image selected, Type set to `Linux`, Version set to `Ubuntu (64-bit)`, and `Skip Unattended Installation` ticked.
+![[vmPopOSVMConfig.png]]
 
 3. Click **Next** to allocate virtual hardware resources:
    * **Base Memory (RAM):** Set to `4096 MB` (4 GB) recommended (`2048 MB` absolute minimum).
@@ -77,8 +76,7 @@ Before starting, ensure you have:
    * Go to **Network** $\rightarrow$ **Adapter 1** and confirm it is attached to **NAT**.
    * Click **OK**.
 
-   > [!example] Screenshot Placeholder 4
-   > VirtualBox VM Settings $\rightarrow$ Display $\rightarrow$ Screen tab showing Video Memory set to `128 MB` and Graphics Controller set to `VMSVGA`.
+![[vmPopVmSummary.png]]
 
    *Verification:* Confirm the VirtualBox summary pane shows `Ubuntu (64-bit)`, `4096 MB` RAM, `128 MB` Video Memory, and your `Pop!_OS` `.iso` attached to the Optical Drive.
 
@@ -88,8 +86,7 @@ Before starting, ensure you have:
 1. Select your `Pop!_OS` VM and click **Start**.
 2. Wait for the `Pop!_OS` live environment to boot and launch the **Install Pop!_OS** wizard automatically.
 
-   > [!example] Screenshot Placeholder 5
-   > `Pop!_OS` live desktop inside VirtualBox displaying the initial "Select Language" installer screen.
+![[vmPopSelectLanguage.png]]
 
 3. Step through the graphical installer prompts:
    * **Select Language & Keyboard Layout:** Choose your language and keyboard layout (e.g., `English` and `English (UK)` or `Australian`).
@@ -98,32 +95,39 @@ Before starting, ensure you have:
    * **Create User Account:** Enter your Full Name, Username, and a strong Password.
    * **Drive Encryption:** Choose **Don't Encrypt** for faster VM performance (or set an encryption password if testing LUKS encryption).
 
-   > [!example] Screenshot Placeholder 6
-   > `Pop!_OS` installer "Select a Drive" screen showing `VBOX HARDDISK` selected prior to clicking `Erase and Install`.
+![[vmPopDontEncrypt.png]]
 
 4. Wait for the file copy and bootloader configuration to finish, then click **Restart Device**.
    * *Verification:* When prompted to remove the installation medium, press `Enter` (or power off the VM, go to **Settings** $\rightarrow$ **Storage**, verify the `.iso` is removed from the optical drive, and start the VM).
 
-   > [!example] Screenshot Placeholder 7
-   > VirtualBox Settings $\rightarrow$ Storage tab showing the `Pop!_OS` `.iso` ejected from the virtual optical drive.
+![[vmPopRemovedISO.png]]
 
 ---
 
 ### Step 5: Complete First-Boot Setup and Install Guest Additions
 1. Log into your new `Pop!_OS` installation and step through the **Welcome** setup wizard (configure Dock behaviour, Top Bar icons, Wi-Fi/Network, Timezone, and Online Accounts).
 
-   > [!example] Screenshot Placeholder 8
-   > `Pop!_OS` COSMIC desktop environment showing the initial user desktop after first login.
+> [!note] Set the following settings:
+> Closest City: Canberra
+> Automatic Updates: OFF
+
+![[vmPopInstalled.png]]
 
 2. To enable dynamic window resizing, shared clipboard, and seamless mouse pointer integration, open the Terminal inside `Pop!_OS` (`Super` + `T`) and install the **VirtualBox Guest Additions** packages:
    ```bash
    sudo apt update
+   ```
+   You will need to enter your password.
+
+   ```bash
    sudo apt install -y build-essential dkms linux-headers-$(uname -r) virtualbox-guest-utils virtualbox-guest-x11
+   ```
+   Wait for this to finish, and finally enter:
+   ```bash
    sudo reboot
    ```
 
-   > [!example] Screenshot Placeholder 9
-   > Resized VirtualBox window on `Ubuntu` showing the `Pop!_OS` desktop scaling dynamically to fit the window resolution.
+![[vmPopResize.gif]]
 
    *Verification:* After `Pop!_OS` reboots, resize the VirtualBox window or press `Right Ctrl` + `F` to enter fullscreen mode; the desktop resolution should automatically adjust to match the window dimensions.
 
@@ -137,7 +141,7 @@ Running `Pop!_OS` inside an `Ubuntu` host demonstrates how two `Debian`/`Ubuntu`
 VirtualBox acts as a **Type-2 (hosted) hypervisor** running in user space on top of your `Ubuntu` host kernel, while presenting emulated and paravirtualised hardware to the guest `Pop!_OS` kernel.
 
 ```mermaid
-flowchart TD
+flowchart LR
     Guest["Pop!_OS (Guest OS, COSMIC Desktop & Apps)"]
     VHW["Virtual Hardware (VMSVGA GPU, VDI Disk, NAT NIC)"]
     VBox["Oracle VirtualBox (Type-2 Hypervisor)"]
