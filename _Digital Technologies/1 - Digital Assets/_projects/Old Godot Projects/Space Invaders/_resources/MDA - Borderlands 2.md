@@ -1,6 +1,7 @@
 ---
 isCurrent: false
 needsUpdating: false
+publish: false
 ---
 
 ### Mechanics

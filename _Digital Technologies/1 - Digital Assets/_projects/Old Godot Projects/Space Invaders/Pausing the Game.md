@@ -2,6 +2,7 @@
 isCurrent: false
 softwareVersion: Godot 4.3
 needsUpdating: false
+publish: false
 ---
 > [!info] Like with other areas of game development, there are many methods and approaches to implement a pause menu. The one shown in this tutorial will be a simple popup menu that stops the execution of the game until the resume button or key is pressed.
 

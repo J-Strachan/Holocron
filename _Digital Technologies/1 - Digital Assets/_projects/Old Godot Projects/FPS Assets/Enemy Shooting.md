@@ -2,6 +2,7 @@
 isCurrent: false
 softwareVersion: Godot 4.3
 needsUpdating: false
+publish: false
 ---
 > [!important] Prerequisites: [[_Digital Technologies/1 - Digital Assets/_projects/Old Godot Projects/FPS Assets/Enemy]]
 

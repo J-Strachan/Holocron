@@ -3,6 +3,7 @@ date: 2024-06-09
 isCurrent: false
 softwareVersion: Godot 4.3
 needsUpdating: false
+publish: false
 ---
 
 > [!note]- Prerequisites

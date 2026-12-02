@@ -2,6 +2,7 @@
 isCurrent: false
 softwareVersion: Godot 4.3
 needsUpdating: false
+publish: false
 ---
 > [!important] Prerequisite: [[_Digital Technologies/1 - Digital Assets/_projects/Old Godot Projects/Space Invaders/Enemy Shooting]]
 

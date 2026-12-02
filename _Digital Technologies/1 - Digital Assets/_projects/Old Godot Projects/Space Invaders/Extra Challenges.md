@@ -2,6 +2,7 @@
 isCurrent: false
 softwareVersion: Godot 4.3
 needsUpdating: false
+publish: false
 ---
 These challenges are intended to be solved individually, without additional support.
 Using google, find out how to complete the task. 

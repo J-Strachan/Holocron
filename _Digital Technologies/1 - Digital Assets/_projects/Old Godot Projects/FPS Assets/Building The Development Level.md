@@ -2,6 +2,7 @@
 isCurrent: false
 softwareVersion: Godot 4.3
 needsUpdating: false
+publish: false
 ---
 
 > [!info] In this tutorial, you will learn how to develop a simple 3D environment. This will be the basis of your FPS.

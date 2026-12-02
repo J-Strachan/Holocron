@@ -3,6 +3,7 @@ date: 2024-06-09
 isCurrent: false
 softwareVersion: Godot 4.3
 needsUpdating: false
+publish: false
 ---
 
 One of the areas of game development that can save you a lot of work in the long run is building assets that you can reuse throughout your game.
