@@ -1,7 +1,7 @@
 ---
 isCurrent: false
 needsUpdating: true
-publish: false
+publish: true
 ---
 
 # Vet Competencies
@@ -14,6 +14,18 @@ publish: false
 
 ## DROID.1
 Installing and configuring an OS
+
+### Networking
+
+### Robotics
+
+[[Installing Raspberry Pi OS in VirtualBox on Ubuntu]]
+
+### Digital Technologies
+
+[[Installing Pop!_OS in VirtualBox on Ubuntu]]
+### Certificate III 
+
 
 ## DROID.2
 

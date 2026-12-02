@@ -1,7 +1,7 @@
 ---
 isCurrent: false
 needsUpdating: true
-publish: false
+publish: true
 ---
 
 

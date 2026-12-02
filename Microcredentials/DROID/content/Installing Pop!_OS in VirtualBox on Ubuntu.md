@@ -35,10 +35,6 @@ Before starting, ensure you have:
    sudo usermod -aG vboxusers $USER
    ```
 
-   > [!example] Screenshot Placeholder 1
-   > `Ubuntu` Terminal window showing the completed `virtualbox` installation and `virtualbox --help | head -n 1` version verification output.
-
-   *Verification:* Run `virtualbox --help | head -n 1` to confirm VirtualBox is installed, then **log out and log back in** to your `Ubuntu` session so your new `vboxusers` group membership takes effect.
 
 ---
 
