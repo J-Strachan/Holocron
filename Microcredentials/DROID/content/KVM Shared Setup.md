@@ -69,6 +69,12 @@ To enable dynamic window resizing, seamless mouse integration, and bidirectional
 
 ```bash
 sudo apt update
+```
+Once completed, enter the following command:
+```bash
 sudo apt install -y qemu-guest-agent spice-vdagent
+```
+Once completed, enter the following command:
+```bash
 sudo reboot
 ```

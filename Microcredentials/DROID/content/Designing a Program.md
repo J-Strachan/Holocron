@@ -45,10 +45,23 @@ We have written these algorithms so that they are simple sequential steps that c
 - **Psuedocode:** The word 'psuedo' means fake, so psuedocode is fake code. It is an informal language that has no rules and is not meant to be compiled or executed by a computer. Psuedocode is used my programmers to plan out what each line of code should do in theory.
 - **Flowcharts:** In programming flowcharts are used to graphically depicts the steps that an algorithm will take. The shapes that are used in a programming flowchart have their own meaning:
 	- **Oval shapes:** These are called *terminal symbols* and represent the start and end points of a program
+		```mermaid
+		flowchart LR
+			start([start])
+		```
 	- **Parallelograms:** These are called *input symbols* and *output symbols*. What information is the user giving the program and what information is the program outputting to the user. 
 		- If it is leaning to the right is in an input.
 		- If it is leaning to the left it is an output.
+		```mermaid
+		flowchart LR
+			input[/input/]
+			output[\output\]
+		```
 	- **Rectangles:** These are called *processing symbols* and are used whenever the program is processing any information or making a calculation.
+		```mermaid
+		flowchart LR
+			process[process]
+		```
 
 
 	<div style="display: flex; gap: 20px;"> 

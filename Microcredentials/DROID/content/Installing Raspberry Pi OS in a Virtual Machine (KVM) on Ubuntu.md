@@ -27,8 +27,7 @@ Standard `Raspberry Pi OS` images are compiled for ARM processors and will not b
 1. Open your browser and navigate to the official Raspberry Pi operating system downloads page (`https://www.raspberrypi.com/software/operating-systems/`).
 2. Scroll to **Raspberry Pi Desktop** (the `Debian`-based `amd64` edition for PC and Mac) and download the `.iso` file.
 
-> [!example] Screenshot 2
-> Capture your browser download bar or `~/Downloads` folder in the file manager showing the completed `Raspberry Pi Desktop` `.iso` file.
+![[vmRpiOSDownloaded.png]]
 
 ---
 
@@ -46,25 +45,24 @@ Standard `Raspberry Pi OS` images are compiled for ARM processors and will not b
    * Select **Video** in the left sidebar and set **Model** to **Virtio**.
    * Click **Apply**, then click **Begin Installation** in the top-left corner.
 
-> [!example] Screenshot 4
-> Capture the `virt-manager` hardware configuration window showing the `Virtio` video model, `20 GiB` storage, and `NAT` network adapter before starting the installation.
-
 ---
 
 ### Step 4: Install `Raspberry Pi Desktop` onto the Virtual Disk
 
-1. When the VM boots from the ISO, use the arrow keys at the boot menu to select **Graphical install** (or boot the live desktop and launch **Install Raspberry Pi OS** from **System Tools**) and press `Enter`.
+1. When the VM boots from the ISO, use the arrow keys at the boot menu to select **Run with persistence**
+2.  Boot the live desktop and launch **Install Raspberry Pi OS** from the desktop and press `Enter`.
 
-> [!example] Screenshot 5
-> Capture the initial `Raspberry Pi Desktop` boot menu or live desktop installer prompt inside the VM window.
+![[vmRpiDesktop.png]]
 
-2. Follow the on-screen installer prompts:
-   * **Language & Keyboard:** Choose your preferred locale (such as `English` and `British English`).
+3. Follow the on-screen installer prompts:
+   * **Language:** Choose your preferred locale (such as `English` and `British English`).
+   * **Region:** Set to Australia and Sydney.
+   * **Keyboard:** Set the keyboard language to **English (US)** and Default.
    * **Partitioning:** Choose **Guided - use entire disk** (or **Erase disk** in the Calamares installer), select the virtual `vda` disk (`VirtIO Block Device`), and write changes to disk.
-   * **Bootloader:** Confirm installing the bootloader to the primary virtual drive (`/dev/vda`) if prompted.
+   ![[vmRpiEraseDisk.png]]
+* **Confirm Installation:** After creating account details, then confirm the installation configuration. Press **Install**
 
-> [!example] Screenshot 6
-> Capture the disk partitioning confirmation step showing the virtual `vda` drive selected.
+![[vmRpiConfirmInstall.png]]
 
 3. When the installation completes, restart the virtual machine.
 4. **Eject the installation ISO:**
@@ -75,17 +73,15 @@ Standard `Raspberry Pi OS` images are compiled for ARM processors and will not b
 
 ### Step 5: Complete First-Boot Setup and Install Guest Tools
 
-1. On first boot into the installed desktop, step through the **Welcome to Raspberry Pi** setup wizard to configure your country, keyboard layout, user account, and system updates.
+1. On first boot into the installed desktop, you will be required to log in and you will be greeted with the standard desktop.
 
-> [!example] Screenshot 8
-> Capture the `Raspberry Pi Desktop` environment after completing the first-boot setup wizard.
+![[vmRpiInstallComplete.png]]
 
 2. **Install Guest Agents:**
 
 ![[KVM Shared Setup#Install Guest Agents for Display Scaling and Clipboard Sharing]]
 
-> [!example] Screenshot 9
-> Capture the `Raspberry Pi Desktop` window resized cleanly to a custom dimension alongside the terminal showing `qemu-guest-agent` and `spice-vdagent` installed.
+![[vmRpiResize.gif]]
 
 ---
 
