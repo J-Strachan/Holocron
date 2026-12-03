@@ -1,4 +1,7 @@
-
+---
+isCurrent: true
+needsUpdating: true
+---
 # Installing `Pop!_OS` in a Virtual Machine (`KVM`) on `Ubuntu`
 
 ## Part 1: Step-by-Step Installation Guide

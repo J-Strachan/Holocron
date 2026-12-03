@@ -1,4 +1,7 @@
-
+---
+isCurrent: true
+needsUpdating: true
+---
 # Installing `Raspberry Pi OS` in a Virtual Machine (`KVM`) on `Ubuntu`
 
 ## Part 1: Step-by-Step Installation Guide
