@@ -39,7 +39,7 @@ This reference note contains reusable setup steps for running virtual machines i
    ```bash
    sudo systemctl enable --now libvirtd
    ```
-4. **Log out of `Ubuntu` completely and log back in** so your updated group permissions take effect.
+4. **Restart your device completely and log back in** so your updated group permissions take effect.
 
 ![[vmInstallConfirmed.png]]
 
