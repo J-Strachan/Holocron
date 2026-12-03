@@ -1,6 +1,7 @@
 ---
 isCurrent: true
 needsUpdating: true
+competency: ICTICT213
 ---
 
 ### Lab Overview & Summary

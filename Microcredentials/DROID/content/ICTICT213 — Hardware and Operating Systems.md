@@ -1,6 +1,7 @@
 ---
 isCurrent: false
 needsUpdating: true
+competency: ICTICT213
 ---
 ## 1. The Relationship Between Application Software, the Operating System, and Hardware
 

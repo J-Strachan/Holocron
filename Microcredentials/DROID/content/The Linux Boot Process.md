@@ -1,6 +1,7 @@
 ---
 isCurrent: true
 needsUpdating: true
+competency: ICTICT213
 ---
 # The Linux Boot Process: A Complete Guide
 

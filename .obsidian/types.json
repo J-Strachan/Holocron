@@ -9,6 +9,7 @@
     "Tutorial Currency Status": "multitext",
     "softwareVersion": "multitext",
     "For Jacob": "checkbox",
-    "index": "number"
+    "index": "number",
+    "competency": "multitext"
   }
 }

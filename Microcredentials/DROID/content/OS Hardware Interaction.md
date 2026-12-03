@@ -1,6 +1,7 @@
 ---
 isCurrent: true
 needsUpdating: true
+competency: ICTICT213
 ---
 # Student Learning Guide & Interview Prep: Application Software, Operating Systems & Hardware
 

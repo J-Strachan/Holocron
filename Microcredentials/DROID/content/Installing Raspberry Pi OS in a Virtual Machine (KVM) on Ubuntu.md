@@ -1,6 +1,7 @@
 ---
 isCurrent: true
 needsUpdating: true
+competency: ICTICT213
 ---
 # Installing `Raspberry Pi OS` in a Virtual Machine (`KVM`) on `Ubuntu`
 
