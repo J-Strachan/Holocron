@@ -1,4 +1,9 @@
-
+---
+isCurrent: true
+needsUpdating: true
+competency:
+  - ICTPRG302
+---
 ### The Program Development Cycle
 
 The process of designing a program can be summarized in the following two steps:
