@@ -52,13 +52,6 @@ DROID.3
 
 Report - All of Term 2?
 
-
-Competencies coverd in S1
-
-[ICTICT213: Use computer operating systems and hardware](https://training.gov.au/training/details/ICTICT213)
-[ICTPRG302: Apply introductory programming techniques](https://training.gov.au/Training/Details/ICTPRG302/unitdetails)
-[BSBCRT301: Develop and apply creative thinking skills](https://training.gov.au/training/details/BSBCRT301/unitdetails)
-
 Need to add:
 [ICTICT223 - Install software applications](https://training.gov.au/Training/Details/ICTICT223/unitdetails) Cert II Only  
 [ICTICT214 - Operate application software packages](https://training.gov.au/Training/Details/ICTICT214/unitdetails)
@@ -67,40 +60,38 @@ Need to add:
 
 
 
+## Task 1.1 - Docker Installation and Configuration
+### Task Overview
+This assignment requires you to demonstrate your understanding of containerisation by deploying a multi-service web application using Docker and Docker Compose. You will provision a Docker environment containing a website and a database, configure them to work together,
 
+Using `docker-compose`, create a multi-service environment, according to the task specifications.
 
+Your `docker-compose.yml` file must:
+- Define the services.
+- Properly configure network connectivity between the website and the database containers.
+- Use volumes to ensure data persistence for the database.
+- Set necessary environment variables (e.g., database credentials).
 
-## ~~Task 1.1 - Docker Installation and Configuration~~
-### ~~Task Overview~~
-~~This assignment requires you to demonstrate your understanding of containerisation by deploying a multi-service web application using Docker and Docker Compose. You will provision a Docker environment containing a website and a database, configure them to work together,~~
-
-~~Using `docker-compose`, create a multi-service environment, according to the task specifications.~~
-
-~~Your `docker-compose.yml` file must:~~
-- ~~Define the services.~~
-- ~~Properly configure network connectivity between the website and the database containers.~~
-- ~~Use volumes to ensure data persistence for the database.~~
-- ~~Set necessary environment variables (e.g., database credentials).~~
-
-### ~~Deliverable/s~~
+### Deliverable/s
 
 | Deliverables                   | Submitted via  |
 | ------------------------------ | -------------- |
 | Docker Container configuration | GitHub project |
 
-### ~~Task 1.1 Competencies~~
+### Task 1.1 Competencies
 
-| Unit Code                                                                            | Unit Title                                        | Cert II Core | Cert II Elective | Cert III Core | Cert III Elective |
-| ------------------------------------------------------------------------------------ | ------------------------------------------------- | :----------: | :--------------: | :-----------: | :---------------: |
-| ~~[ICTICT213](https://training.gov.au/Training/Details/ICTICT213/unitdetails)	<br>~~ | ~~Use computer operating systems and hardware~~   |    ~~✅~~     |                  |               |       ~~✅~~       |
-| ~~[ICTICT223](https://training.gov.au/Training/Details/ICTICT223/unitdetails)~~      | ~~Install software applications~~                 |              |      ~~✅~~       |               |                   |
-| [ICTICT214](https://training.gov.au/Training/Details/ICTICT214/unitdetails)          | Operate application software packages (Element 4) |      ✅       |                  |               |         ✅         |
+These are implemented through the DROID microcredential.
 
-### ~~Assessment Task~~
+| Unit Code                                                                        | Unit Title                                  | Cert II Core | Cert II Elective | Cert III Core | Cert III Elective |
+| -------------------------------------------------------------------------------- | ------------------------------------------- | :----------: | :--------------: | :-----------: | :---------------: |
+| [ICTICT213](https://training.gov.au/Training/Details/ICTICT213/unitdetails)	<br> | Use computer operating systems and hardware |      ✅       |                  |               |         ✅         |
+| [ICTPRG302](https://training.gov.au/Training/Details/ICTPRG302/qualifications)   | Apply introductory programming techniques   |              |                  |       ✅       |                   |
+| BSBCRT301                                                                        | Develop and apply creative thinking skills  |              |                  |       ✅       |                   |
 
-~~https://classroom.google.com/c/NzkyMDMwMjMzMDEy/a/ODQ1NDI4MDg0MDI0/details~~
 
-~~Hardware Quiz : https://docs.google.com/forms/d/e/1FAIpQLSdROuBbDqSfSs5Vv_TXLdyMnGG2UfAjavmXHxyZ9-DEB9ar1w/viewform?usp=dialog&authuser=0~~
+### Assessment Task
+
+TBD
 
 ## Task 1.2 - Report
 ### Task Overview
@@ -115,15 +106,15 @@ You are required to write a technical report in a single Markdown file that docu
 
 ### Task 1.2 Competencies
 
-| Unit Code                                                                   | Unit Title                                             | Cert II Core | Cert II Elective | Cert III Core | Cert III Elective |
-| --------------------------------------------------------------------------- | ------------------------------------------------------ | :----------: | :--------------: | :-----------: | :---------------: |
-| [ICTICT214](https://training.gov.au/Training/Details/ICTICT214/unitdetails) | Operate application software packages (Elements 1 & 2) |      ✅       |                  |               |         ✅         |
-| [BSBTEC201](https://training.gov.au/training/details/BSBTEC201/unitdetails) | Use business software applications                     |              |        ✅         |               |         ✅         |
+| Unit Code                                                                   | Unit Title                                                | Cert II Core | Cert II Elective | Cert III Core | Cert III Elective |
+| --------------------------------------------------------------------------- | --------------------------------------------------------- | :----------: | :--------------: | :-----------: | :---------------: |
+| [ICTICT214](https://training.gov.au/Training/Details/ICTICT214/unitdetails) | Operate application software packages (Elements 1, 2 & 4) |      ✅       |                  |               |         ✅         |
+| [BSBTEC201](https://training.gov.au/training/details/BSBTEC201/unitdetails) | Use business software applications                        |              |        ✅         |               |         ✅         |
 
 
 ### Task 1.2 Assessment Task
 
-https://classroom.google.com/c/NzkyMDMwMjMzMDEy/a/ODU2NDE5NjMwMjc3/details
+TBD
 
 
 ## Task 1.3 - Invoice
@@ -147,4 +138,4 @@ You will build the invoice, including adding specific details and then submit as
 
 ### Task 1.3 Assessment Task
 
-https://classroom.google.com/c/NzkyMDMwMjMzMDEy/a/ODA5Nzc1MDkyOTUy/details
+TBD

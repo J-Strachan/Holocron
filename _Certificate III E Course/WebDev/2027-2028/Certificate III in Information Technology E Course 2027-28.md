@@ -1,18 +1,13 @@
 ---
-isCurrent: false
+isCurrent: true
 needsUpdating: true
 ---
 Want to Study and earn competencies towards the Certificate III in Information Technology? [[Why Study the Certificate III in Information Technology Course|See this page]].
 
 See [[Course|Course]] for details on the course
 
-> [!important]- Meeting Schedule
-> Here is the meeting schedule for one-on-meetings with your instructor.
-> If you are unable to attend, please contact your instructor **prior** to the scheduled time - ryan.cather@ed.act.edu.au
-> 
-> https://docs.google.com/spreadsheets/d/1CRYXbGF72FOSdTZk5OMBUAiqRUMKscUmO3pwiwMV3-A/edit?usp=sharing
-> 
-> Note: This is subject to change based on availability and/or school events. It is your responsibility to know when your meetings are booked.
+![[eCourseComparison.png]]
+
  
 # Semester 1 - Infrastructure
 
