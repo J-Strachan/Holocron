@@ -17,21 +17,61 @@ Installing and configuring an OS
 
 ### Networking
 
+
+
 ### Robotics
 
-[[Installing Raspberry Pi OS in VirtualBox on Ubuntu]]
+[[Installing Raspberry Pi OS in a Virtual Machine (KVM) on Ubuntu]]
 
 ### Digital Technologies
 
-[[Installing Pop!_OS in VirtualBox on Ubuntu]]
+| Line 5                                          | All other lines                                             |
+| ----------------------------------------------- | ----------------------------------------------------------- |
+| [[RaspberryPiOS Imaging and First Boot Common]] | [[Installing Pop!_OS in a Virtual Machine (KVM) on Ubuntu]] |
+
 ### Certificate III 
+
 
 
 ## DROID.2
 
 Programming fundamentals
 
+### Networking
+
+
+
+### Robotics
+
+
+
+### Digital Technologies
+
+| Line 5 | All other lines |
+| ------ | --------------- |
+|        |                 |
+
+### Certificate III 
+
 
 ## DROID.3
 
 Creative thinking.
+
+### Networking
+
+
+
+### Robotics
+
+
+
+### Digital Technologies
+
+| Line 5 | All other lines |
+| ------ | --------------- |
+|        |                 |
+
+### Certificate III 
+
+

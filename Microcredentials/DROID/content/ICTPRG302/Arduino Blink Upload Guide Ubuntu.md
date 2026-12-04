@@ -1,6 +1,8 @@
 ---
 isCurrent: true
 needsUpdating: true
+competency:
+  - ICTPRG302
 ---
 
 
@@ -45,6 +47,9 @@ Before plugging anything in, inspect the physical board—including the **silksc
 2. Plug your board into a USB port on your computer using a **data-capable USB cable** (note: charge-only cables will power the board but will not appear in `lsusb`), then run:
    ```bash
    lsusb
+   ```
+   and then:
+   ```bash
    sudo dmesg -T | tail -n 15
    ```
 3. Match your connected board against the reference table below:
