@@ -129,6 +129,12 @@ For the **Robotics & Mechatronics** stream, install **Visual Studio Code** (and 
 sudo apt install -y code git
 ```
 
+For the **Digital Technology** stream, install **Visual Studio Code** (and Python3) directly from the command line:
+```bash
+sudo apt install -y code python3
+```
+##### Use the Visual Studio Code application to install the python extensions.
+
 _(Verification: Run `code --version` and `git --version` in the terminal to confirm installation)._
 ### 4.4 Configure Hardware Permissions for Arduino Integration (`PC 2.6`, `3.3`)
 
