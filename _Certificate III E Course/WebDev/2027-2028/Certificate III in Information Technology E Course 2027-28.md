@@ -6,7 +6,7 @@ Want to Study and earn competencies towards the Certificate III in Information T
 
 See [[Course|Course]] for details on the course
 
-![[eCourseComparison.png]]
+![[ECourseVsBSSS.png]]
 
  
 # Semester 1 - Infrastructure
