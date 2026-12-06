@@ -86,7 +86,7 @@ These are implemented through the DROID microcredential.
 | -------------------------------------------------------------------------------- | ------------------------------------------- | :----------: | :--------------: | :-----------: | :---------------: |
 | [ICTICT213](https://training.gov.au/Training/Details/ICTICT213/unitdetails)	<br> | Use computer operating systems and hardware |      ✅       |                  |               |         ✅         |
 | [ICTPRG302](https://training.gov.au/Training/Details/ICTPRG302/qualifications)   | Apply introductory programming techniques   |              |                  |       ✅       |                   |
-| BSBCRT301                                                                        | Develop and apply creative thinking skills  |              |                  |       ✅       |                   |
+| [BSBCRT301](https://training.gov.au/Training/Details/BSBCRT301/qualifications)   | Develop and apply creative thinking skills  |              |                  |       ✅       |                   |
 
 
 ### Assessment Task
@@ -98,18 +98,24 @@ TBD
 
 You are required to write a technical report in a single Markdown file that documents the installation and configuration of a Docker environment. The report must provide a detailed, step-by-step guide, including the complete `docker-compose.yml`file with explanations for each part, commands to manage the containers, and instructions for verifying the setup. Additionally, the report should list all necessary software and tools, and it must contain at least two Mermaid diagrams to visually represent the container architecture and service communication.
 
+You are to submit a invoice, using a provided Google Sheet (on Google Classroom). The invoice should 
+reflect the amount of hours you have worked on Project 1, and be used to submit to your client to be paid.
+
+You will build the invoice, including adding specific details and then submit as part of the GitHub Repository.
+
 ### Deliverable/s
 
-| Deliverables       | Submitted via |
-| ------------------ | ------------- |
-| Technical Document | GitHub        |
+| Deliverables                        | Submitted via |
+| ----------------------------------- | ------------- |
+| Technical Document                  | GitHub        |
+| Spreadsheet as a XLSX **and** a PDF | GitHub        |
 
 ### Task 1.2 Competencies
 
-| Unit Code                                                                   | Unit Title                                                | Cert II Core | Cert II Elective | Cert III Core | Cert III Elective |
-| --------------------------------------------------------------------------- | --------------------------------------------------------- | :----------: | :--------------: | :-----------: | :---------------: |
-| [ICTICT214](https://training.gov.au/Training/Details/ICTICT214/unitdetails) | Operate application software packages (Elements 1, 2 & 4) |      ✅       |                  |               |         ✅         |
-| [BSBTEC201](https://training.gov.au/training/details/BSBTEC201/unitdetails) | Use business software applications                        |              |        ✅         |               |         ✅         |
+| Unit Code                                                                   | Unit Title                            | Cert II Core | Cert II Elective | Cert III Core | Cert III Elective |
+| --------------------------------------------------------------------------- | ------------------------------------- | :----------: | :--------------: | :-----------: | :---------------: |
+| [ICTICT214](https://training.gov.au/Training/Details/ICTICT214/unitdetails) | Operate application software packages |      ✅       |                  |               |         ✅         |
+| [BSBTEC201](https://training.gov.au/training/details/BSBTEC201/unitdetails) | Use business software applications    |              |        ✅         |               |         ✅         |
 
 
 ### Task 1.2 Assessment Task
@@ -117,24 +123,23 @@ You are required to write a technical report in a single Markdown file that docu
 TBD
 
 
-## Task 1.3 - Invoice
+## Task 1.3 - ??
 ### Task Overview
 
-You are to submit a invoice, using a provided Google Sheet (on Google Classroom). The invoice should 
-reflect the amount of hours you have worked on Project 1, and be used to submit to your client to be paid.
 
-You will build the invoice, including adding specific details and then submit as part of the GitHub Repository.
 ### Deliverable/s
 
-| Deliverables                        | Submitted via |
-| ----------------------------------- | ------------- |
-| Spreadsheet as a XLSX **and** a PDF | GitHub        |
+| Deliverables | Submitted via |
+| ------------ | ------------- |
+| TBD          | TBD           |
+
 
 ### Task 1.3 Competencies
 
-| Unit Code                                                                       | Unit Title                                            | Cert II Core | Cert II Elective | Cert III Core | Cert III Elective |
-| ------------------------------------------------------------------------------- | ----------------------------------------------------- | :----------: | :--------------: | :-----------: | :---------------: |
-| [ICTICT214](https://training.gov.au/Training/Details/ICTICT214/unitdetails) | Operate application software packages (Element 3) |    ✅     |                  |               |       ✅       |
+| Unit Code | Unit Title | Cert II Core | Cert II Elective | Cert III Core | Cert III Elective |
+| --------- | ---------- | :----------: | :--------------: | :-----------: | :---------------: |
+| TBD       |            |              |                  |               |                   |
+
 
 ### Task 1.3 Assessment Task
 
