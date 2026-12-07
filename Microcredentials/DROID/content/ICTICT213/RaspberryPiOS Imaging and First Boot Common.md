@@ -33,9 +33,9 @@ This guide covers preparing a microSD card using **Raspberry Pi Imager**, perfor
 
 Complete the installation step for your host workstation before continuing to Step 2:
 
-- **`Windows`:** Follow [[01 - Installing Raspberry Pi Imager on Windows]]
-- **`macOS`:** Follow [[02 - Installing Raspberry Pi Imager on macOS]]
-- **`Ubuntu` Linux:** Follow [[03 - Installing Raspberry Pi Imager on Ubuntu]]
+- **`Windows`:** Follow [[Installing Raspberry Pi Imager on Windows]]
+- **`macOS`:** Follow [[Installing Raspberry Pi Imager on macOS]]
+- **`Ubuntu` Linux:** Follow [[Installing Raspberry Pi Imager on Ubuntu]]
 
 ## Step 2: Configure and Write the OS Image (`PC 1.3`, `2.2`)
 
