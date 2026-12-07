@@ -1,4 +1,9 @@
-## isCurrent: true needsUpdating: true competency: ICTICT213
+---
+isCurrent: true
+needsUpdating: true
+competency:
+  - ICTICT213
+---
 
 # How to Flash `Raspberry Pi OS` and Configure Your Pi (`ICTICT213`)
 

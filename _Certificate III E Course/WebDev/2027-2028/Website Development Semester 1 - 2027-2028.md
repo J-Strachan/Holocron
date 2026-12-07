@@ -90,12 +90,11 @@ These are implemented through the DROID microcredential.
 >- Certificate II in Applied Digital Technologies, or 
 >- Certificate III in Information Technology
 
-You are required to write a technical report in a single Markdown file that documents the installation and configuration of a Docker environment. The report must provide a detailed, step-by-step guide, including the complete `docker-compose.yml`file with explanations for each part, commands to manage the containers, and instructions for verifying the setup. Additionally, the report should list all necessary software and tools, and it must contain at least two Mermaid diagrams to visually represent the container architecture and service communication.
+In this task, you will step into the role of an IT consultant wrapping up your Docker server project for a client.
 
-You are to submit a invoice, using a provided Google Sheet (on Google Classroom). The invoice should 
-reflect the amount of hours you have worked on Project 1, and be used to submit to your client to be paid.
+Using a clear business template and a well-organised digital filing system via GitHub Desktop, you will write a professional final report summarising your completed server work and create an itemised client invoice.
 
-You will build the invoice, including adding specific details and then submit as part of the GitHub Repository.
+By the end of the task, you will have formatted, saved, and version-controlled a polished final project package ready for client sign-off.
 
 
 ### ARCHIVIST.1 Competencies
@@ -113,7 +112,11 @@ You will build the invoice, including adding specific details and then submit as
 
 >[!warning] This is for students completing the Certificate II in Applied Digital Technologies ONLY.
 
+In this task, you will evaluate and demonstrate the industry-standard technologies powering your Docker server containers—such as Docker, Git/GitHub, and Linux.
 
+First, you will write short, focused responses (50–100 words each) covering how you classified and sourced these tools, their environmental benefits, and improvements made from your trainer's feedback.
+
+Then, you will sit down with your trainer for a short interview and live walkthrough where you demonstrate key features of your running containers, show the official sources you used, and answer targeted questions about how the technology works.
 
 
 ### ARCHIVIST.2 Competencies
