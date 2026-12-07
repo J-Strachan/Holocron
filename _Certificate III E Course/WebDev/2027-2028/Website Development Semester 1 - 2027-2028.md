@@ -60,7 +60,7 @@ Need to add:
 
 
 
-## Task 1.1 - Docker Installation and Configuration
+## DROID Microcredential
 ### Task Overview
 This assignment requires you to demonstrate your understanding of containerisation by deploying a multi-service web application using Docker and Docker Compose. You will provision a Docker environment containing a website and a database, configure them to work together,
 
@@ -72,13 +72,7 @@ Your `docker-compose.yml` file must:
 - Use volumes to ensure data persistence for the database.
 - Set necessary environment variables (e.g., database credentials).
 
-### Deliverable/s
-
-| Deliverables                   | Submitted via  |
-| ------------------------------ | -------------- |
-| Docker Container configuration | GitHub project |
-
-### Task 1.1 Competencies
+### DROID Microcredential Competencies
 
 These are implemented through the DROID microcredential.
 
@@ -89,12 +83,12 @@ These are implemented through the DROID microcredential.
 | [BSBCRT301](https://training.gov.au/Training/Details/BSBCRT301/qualifications)   | Develop and apply creative thinking skills  |              |                  |       ✅       |                   |
 
 
-### Assessment Task
-
-TBD
-
-## Task 1.2 - Report
+## ARCHIVIST.1
 ### Task Overview
+
+>[!warning] This is for students completing either the;
+>- Certificate II in Applied Digital Technologies, or 
+>- Certificate III in Information Technology
 
 You are required to write a technical report in a single Markdown file that documents the installation and configuration of a Docker environment. The report must provide a detailed, step-by-step guide, including the complete `docker-compose.yml`file with explanations for each part, commands to manage the containers, and instructions for verifying the setup. Additionally, the report should list all necessary software and tools, and it must contain at least two Mermaid diagrams to visually represent the container architecture and service communication.
 
@@ -103,14 +97,8 @@ reflect the amount of hours you have worked on Project 1, and be used to submit 
 
 You will build the invoice, including adding specific details and then submit as part of the GitHub Repository.
 
-### Deliverable/s
 
-| Deliverables                        | Submitted via |
-| ----------------------------------- | ------------- |
-| Technical Document                  | GitHub        |
-| Spreadsheet as a XLSX **and** a PDF | GitHub        |
-
-### Task 1.2 Competencies
+### ARCHIVIST.1 Competencies
 
 | Unit Code                                                                   | Unit Title                            | Cert II Core | Cert II Elective | Cert III Core | Cert III Elective |
 | --------------------------------------------------------------------------- | ------------------------------------- | :----------: | :--------------: | :-----------: | :---------------: |
@@ -118,29 +106,19 @@ You will build the invoice, including adding specific details and then submit as
 | [BSBTEC201](https://training.gov.au/training/details/BSBTEC201/unitdetails) | Use business software applications    |              |        ✅         |               |         ✅         |
 
 
-### Task 1.2 Assessment Task
-
-TBD
 
 
-## Task 1.3 - ??
+## ARCHIVIST.2
 ### Task Overview
 
-
-### Deliverable/s
-
-| Deliverables | Submitted via |
-| ------------ | ------------- |
-| TBD          | TBD           |
+>[!warning] This is for students completing the Certificate II in Applied Digital Technologies ONLY.
 
 
-### Task 1.3 Competencies
-
-| Unit Code | Unit Title | Cert II Core | Cert II Elective | Cert III Core | Cert III Elective |
-| --------- | ---------- | :----------: | :--------------: | :-----------: | :---------------: |
-| TBD       |            |              |                  |               |                   |
 
 
-### Task 1.3 Assessment Task
+### ARCHIVIST.2 Competencies
 
-TBD
+| Unit Code | Unit Title                                               | Cert II Core | Cert II Elective | Cert III Core | Cert III Elective |
+| --------- | -------------------------------------------------------- | :----------: | :--------------: | :-----------: | :---------------: |
+| ICTICT221 | Identify and use specific industry standard technologies |              |        ✅         |               |         ✅         |
+

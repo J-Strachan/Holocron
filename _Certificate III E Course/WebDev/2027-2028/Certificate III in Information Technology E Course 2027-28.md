@@ -15,11 +15,11 @@ See [[Course|Course]] for details on the course
 
 ![[Website Development Semester 1 - 2027-2028#Overview|Semester 1]]
 
-![[Website Development Semester 1 - 2027-2028#Task 1.1 Competencies]]
+![[Website Development Semester 1 - 2027-2028#DROID Microcredential Competencies]]
 
-![[Website Development Semester 1 - 2027-2028#Task 1.2 Competencies]]
+![[Website Development Semester 1 - 2027-2028#ARCHIVIST.1 Competencies]]
 
-![[Website Development Semester 1 - 2027-2028#Task 1.3 Competencies]]
+![[Website Development Semester 1 - 2027-2028#ARCHIVIST.2 Competencies]]
 
 # Semester 2 - Shopfront Website
 
