@@ -17,7 +17,7 @@ Installing and configuring an OS
 
 ### Networking
 
-
+Docker? or VM?
 
 ### Robotics
 
@@ -31,7 +31,7 @@ Installing and configuring an OS
 
 ### Certificate III 
 
-
+Docker!
 
 ## DROID.2
 
