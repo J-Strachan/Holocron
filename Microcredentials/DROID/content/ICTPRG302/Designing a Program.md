@@ -107,7 +107,7 @@ flowchart TD
 	
 	subgraph Chart2["Payroll flowchart"]
 		direction TD
-			2A([Start]) --> 2B[\Enter hte number of hours the employee worked\]
+			2A([Start]) --> 2B[\Enter the number of hours the employee worked\]
 			2B --> 2C[/hours/]
 			2C --> 2D[\Enter the employee's horly pay rate\]
 			2D --> 2E[/payRate/]
