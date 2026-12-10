@@ -1,6 +1,8 @@
 ---
 isCurrent: true
 needsUpdating: true
+competency:
+  - ICTICT213
 ---
 ## Variables
 
@@ -14,7 +16,7 @@ flowchart TD
 	D[The variables value]
 ```
 For example if we were creating the payroll calculator from the last lesson and wanted to introduce a variable for the base payRate we could use the statement
-```python
+```cpp
 int payRate = 18.75
 ```
 In this example:
