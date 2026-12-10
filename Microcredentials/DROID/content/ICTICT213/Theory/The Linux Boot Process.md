@@ -9,21 +9,7 @@ competency: ICTICT213
 
 When you press the power button on a Linux computer, a strict chain of six handoffs wakes up the hardware, loads the operating system core into memory, and launches your user interface. This guide breaks down the **six core stages** of the Linux boot process—tailored for Year 11 and 12 IT / Digital Technologies students in the ACT—moving from low-level motherboard firmware up to the login screen.
 
-```mermaid
-flowchart LR
-    A["1. Firmware (BIOS / UEFI)<br/>Runs POST & checks boot order"] --> B["2. MBR / EFI System Partition<br/>Locates stage-1 bootloader code"]
-    B --> C["3. Bootloader (GRUB2)<br/>Reads grub.cfg & loads kernel + initramfs into RAM"]
-    C --> D["4. Linux Kernel & initramfs<br/>Decompresses kernel, loads drivers & mounts root (/)"]
-    D --> E["5. Init System (systemd - PID 1)<br/>Starts background daemons in parallel"]
-    E --> F["6. Runlevel / Target & User Login<br/>Reaches graphical.target & opens desktop"]
-
-    style A fill:#1e293b,stroke:#38bdf8,stroke-width:2px,color:#f8fafc
-    style B fill:#1e293b,stroke:#38bdf8,stroke-width:2px,color:#f8fafc
-    style C fill:#1e293b,stroke:#34d399,stroke-width:2px,color:#f8fafc
-    style D fill:#1e293b,stroke:#34d399,stroke-width:2px,color:#f8fafc
-    style E fill:#1e293b,stroke:#a78bfa,stroke-width:2px,color:#f8fafc
-    style F fill:#1e293b,stroke:#a78bfa,stroke-width:2px,color:#f8fafc
-```
+![[linuxBootProcess.png]]
 
 ### The 6 Stages of the Linux Boot Process
 

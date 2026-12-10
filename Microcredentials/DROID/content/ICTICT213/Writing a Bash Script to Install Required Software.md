@@ -3,12 +3,14 @@ isCurrent: true
 needsUpdating: true
 competency: ICTICT213
 ---
+
 ## Part 1: Essential Terminal Commands
 
 Before writing a script, you need to know how to navigate the terminal. Open your terminal (`Ctrl + Alt + T` on Ubuntu/Raspberry Pi) and try these core commands:
 
 - `pwd` (**P**rint **W**orking **D**irectory): Shows the exact folder you are currently inside.
 - `ls` (**L**i**s**t): Displays all files and folders in your current location.
+	- `ls -la`: The `-l` flag provides detailed metadata. The `-a` flag ensures that all files, including hidden are included.
 - `cd <folder>` (**C**hange **D**irectory): Moves you into a different folder (e.g., `cd Desktop`). Use `cd ..` to go back up one level.
 - `mkdir <name>` (**M**a**k**e **Dir**ectory): Creates a new folder.
 - `nano <filename>` : Opens a simple, beginner-friendly text editor directly inside the terminal.
@@ -167,15 +169,13 @@ chmod +x setup_pi.sh
 ```
 
 ## Quick Reference Cheat Sheet
-
-|                             |                                                                 |
-| --------------------------- | --------------------------------------------------------------- |
-| **Command / Syntax**        | **Description**                                                 |
-| `#!/bin/bash`               | Required first line of a Bash script.                           |
-| `chmod +x file.sh`          | Gives a script permission to run. chmod is short of change mode |
-| `./file.sh`                 | Executes a script in the current folder.                        |
-| `sudo apt update`           | Refreshes the software catalog.                                 |
-| `sudo apt install <app> -y` | Installs an app without asking for confirmation.                |
-| `echo "Text"`               | Displays text in the terminal.                                  |
-| `read VAR_NAME`             | Saves user keyboard input into a variable.                      |
-| `$VAR_NAME`                 | Retrieves the value stored inside a variable.                   |
+| **Command / Syntax**        | **Description**                                  |
+| --------------------------- | ------------------------------------------------ |
+| `#!/bin/bash`               | Required first line of a Bash script.            |
+| `chmod +x file.sh`          | Gives a script permission to run.                |
+| `./file.sh`                 | Executes a script in the current folder.         |
+| `sudo apt update`           | Refreshes the software catalog.                  |
+| `sudo apt install <app> -y` | Installs an app without asking for confirmation. |
+| `echo "Text"`               | Displays text in the terminal.                   |
+| `read VAR_NAME`             | Saves user keyboard input into a variable.       |
+| `$VAR_NAME`                 | Retrieves the value stored inside a variable.    |
