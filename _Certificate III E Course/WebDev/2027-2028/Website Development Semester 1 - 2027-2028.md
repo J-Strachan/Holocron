@@ -1,5 +1,5 @@
 ---
-isCurrent: false
+isCurrent: true
 needsUpdating: true
 ---
 # Overview
@@ -17,7 +17,7 @@ Classes on Thursday's (2-4pm) will cover the topics below. Assessments are due o
 
 | Week                                     | Content                                                                                                                                          | Resources | Assessments Due |
 | ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | --------- | --------------- |
-| ![[S1 Calendar#School Events - Week 1]]  |                                                                                                                                                  |           |                 |
+| ![[S1 Calendar#School Events - Week 1]]  | [[Permission Notes\|Permission Notes!!!!]] New Students: These need to be completed by parents/guardians ASAP.                                   |           |                 |
 | ![[S1 Calendar#School Events - Week 2]]  |                                                                                                                                                  |           |                 |
 | ![[S1 Calendar#School Events - Week 3]]  |                                                                                                                                                  |           |                 |
 | ![[S1 Calendar#School Events - Week 4]]  |                                                                                                                                                  |           |                 |

@@ -1,5 +1,7 @@
 ---
 competency: ICTICT213
+isCurrent: true
+needsUpdating: true
 ---
 
 # `KVM` Shared Setup Components on `Ubuntu`
