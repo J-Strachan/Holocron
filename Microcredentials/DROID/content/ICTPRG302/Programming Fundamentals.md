@@ -1,3 +1,7 @@
+---
+isCurrent: true
+needsUpdating: true
+---
 ## Variables
 
 Most programming languages require that you **declare** all of the variables that you intend to use in a program
