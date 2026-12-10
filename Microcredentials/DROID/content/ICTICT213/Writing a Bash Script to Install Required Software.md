@@ -1,6 +1,7 @@
 ---
 isCurrent: true
 needsUpdating: true
+competency: ICTICT213
 ---
 
 ## Part 1: Essential Terminal Commands
@@ -22,7 +23,7 @@ To install software, you need administrator privileges, which we get by putting 
 2. `sudo apt upgrade -y` — Installs the newest versions of software already on your system. The `-y` flag automatically answers "Yes" to any confirmation prompts.
 3. `sudo apt install <package_name> -y` — Downloads and installs a specific program.
 
-## Part 2: Anatomy of a Bash Script
+## Part 2: Anatomy of a Bash Script 
 
 Let's create a workspace for your scripts. Run these commands in your terminal:
 
@@ -102,7 +103,7 @@ Save (`Ctrl + O`, `Enter`), exit (`Ctrl + X`), make it executable (`chmod +x gre
 If you have done this correctly your output should look like this (spell your name correctly when you do this)
 ![[bashPart3Step1.png]]
 
-## Part 4.1: Building the Software Installer Script
+## Part 4.1: Building the Software Installer Script (`PC 2.5, 2.6')
 
 Now it's time for the main project. You are going to write a script that updates a Linux system and installs the tools needed for your subject
 
@@ -168,7 +169,6 @@ chmod +x setup_pi.sh
 ```
 
 ## Quick Reference Cheat Sheet
-
 | **Command / Syntax**        | **Description**                                  |
 | --------------------------- | ------------------------------------------------ |
 | `#!/bin/bash`               | Required first line of a Bash script.            |
