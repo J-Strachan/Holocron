@@ -4,7 +4,7 @@ needsUpdating: true
 For Jacob: false
 ---
 > [!note]- Project Overview 
-> ![[_Digital Technologies/1 - Digital Assets/_projects/Old Godot Projects/Space Invaders/Project Overview|Project Overview]]
+> 
 
 
 # Semester Plan

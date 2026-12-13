@@ -125,7 +125,6 @@ Modules also reduce the duplication of code within a program. If a specific oper
 ##### Better Testing and Editing
 When each task within a program is contained in its own module, testing and debugging becomes simpler. Programmers can test each module/function individually to determine whether it is correctly working. Furthermore when fixing errors in an operation that you do multiple times in a program you only need to fix 1 error rather than searching your program for each time it is used.
 
-
 ## Classes
 A class is code that specified the variables and functions for a particular type of object. Think of a class like a "blueprint" for objects that will exist in your program. Like the blueprint for a house it serves a similar purpose. The blueprint is not a house, but it is a detailed description of a house and all the things a house needs to do. The blueprint will contain variables like number of rooms and paint colour. When we use the blueprint to build the actual house, we could say we are building the house described in the blueprints, we could make small adjustments to the blueprints, we could make a thousand identical houses from the same blueprint. 
 
@@ -148,10 +147,8 @@ new House(4, 2, 4, true, false, false, false)
 ```
 ![[houseClassExample2.png]]
 
+![[Theory#Algorithm Design - Sequence]]
 
-## Decisions
+![[Theory#Algorithm Design - Decisions]]
 
-
-
-## Sequences
-## Loops
+![[Theory#Algorithm Design - Loops]]
