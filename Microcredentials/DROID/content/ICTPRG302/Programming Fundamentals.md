@@ -1,137 +1,235 @@
 ---
+theme: night
+transition: slide
+highlightTheme: monokai
+width: 1280
+height: 720
+margin: 0.3
+minScale: 0.2
+maxScale: 1.5
 isCurrent: true
 needsUpdating: true
 competency:
   - ICTICT213
 ---
+
+
+# Programming Fundamentals
+
+### Competency: ICTICT213
+---
+
 ## Variables
 
-Most programming languages require that you **declare** all of the variables that you intend to use in a program
-- **Variable Declaration:** A statement that typically specifies the kind of variable that is being declared, the variables name, and the value of the variable. In most situations the variable declaration contains 4 important components (however there are times and situations where 1 or more pieces will be missing but it's situational)
+Most programming languages require that you **declare** all of the variables that you intend to use in a program.
+
+- **Variable Declaration:** A statement that specifies the kind of variable, its name, and its value.
+    
+- Contains **4 main components** _(though 1 or more may be missing depending on the language/situation)_.
+    
+
+--
+
+### Components of a Variable Declaration
+
 ```mermaid
-flowchart TD
-	A[The variable data type]
-	B[The variable's name]
-	C[The assignment operator =]
-	D[The variables value]
+flowchart LR
+	A[1. Data Type] --> B[2. Variable Name]
+	B --> C[3. Assignment Operator =]
+	C --> D[4. Variable Value]
 ```
-For example if we were creating the payroll calculator from the last lesson and wanted to introduce a variable for the base payRate we could use the statement
-```cpp
+
+**Example (Payroll Calculator):**
+
+```psuedocode
 int payRate = 18.75
 ```
-In this example:
-- **int** is the variable data type
-- **payrate** is the name of the variable
-- the assignment operator is **=** in most programming languages
-- **18.75** is the value of the variable
 
-There are a variety of variable data types that you will use in programming. Most commonly you will use
-- **int:** Integer variables store a whole number without decimals, including negative numbers and zero
-- **float:** Floating-Point variables store numbers with fractional or decimal parts
-- **bool:** Boolean variables store logical values with only two possible states: **true** or **false**
-- **char:** Character variables store a single letter, digit, punctuation mark, or symbol
-- **str:** String variables store a sequence of characters used to represent text
-#### Operators
-Throughout your program you will make changes to the value of variables. We use basic mathematical operators to do so but they are occasionally different in programming. 
-To use an operator to change a variable value you use the following sequence of code
+- `int` — Variable data type
+    
+- `payRate` — Variable name
+    
+- `=` — Assignment operator
+    
+- `18.75` — Value of the variable
+    
+
+--
+
+### Common Data Types
+
+- **`int` (Integer):** Whole numbers without decimals, including negative numbers and zero (e.g., `42`, `-7`).
+    
+- **`float` (Floating-Point):** Numbers with fractional or decimal parts (e.g., `18.75`, `3.14`).
+    
+- **`bool` (Boolean):** Logical values with only two states: `true` or `false`.
+    
+- **`char` (Character):** A single letter, digit, punctuation mark, or symbol (e.g., `'A'`, `'?'`).
+    
+- **`str` (String):** A sequence of characters used to represent text (e.g., `"Hello"`).
+    
+
+--
+## Operators
+
+Throughout your program, you will make changes to the value of variables using mathematical operators.
 
 ```mermaid
-flowchart TD
-	A[The variable's name]
-	B[The relevant operator symbol]
-	C[The value the variable is being changed by/to]
+flowchart LR
+	A[Variable Name] --> B[Operator Symbol]
+	B --> C[Value Changed By/To]
 ```
 
-Here are some basic examples of commonly used operators in programming. For all of these the rules of the original variable type would apply and you would get an error if you broke those rules.
+> [!warning] The rules of the original variable type still apply—breaking them will cause an error!
 
-If we wanted to completely change the value of a variable to something entirely new we would reuse the **=** symbol.
-```python
+--
+
+### Assignment Operator
+
+**Reassigning a completely new value (`=`):**
+
+```psuedocode
 payRate = 24
 ```
-> [!hint]-
-> Think of this statement as "THE PAY RATE NOW EQUALS 24" 
 
-If we wanted to increase the variable by an amount we would use the **+=** symbol
-```python
+> _"The pay rate now equals 24."_
+
+--
+### Addition & Subtraction
+
+**Increasing a variable (`+=`):**
+
+```psuedocode
 payRate += 2
 ```
- > [!hint]-
+
+> [!hint]-
 >This is exactly the same as stating the "THE PAY RATE NOW EQUALS ITSELF PLUS 2"
 >This would have the same output as
->```python
+>```psuedocode
 >payRate = payRate + 2
 >```
 
-The same is true for the **-=** symbol
-```python
+**Decreasing a variable (`-=`):**
+
+```psuedocode
 payRate -= 5
 ```
-> [!Question]
-> What would payRate now be equal to after these three operator statments?
 
-The last 2 basic mathematical operators are:
-- <strong>*</strong> is the symbol for multiplication
-- **/** is the symbol for division
-> [!Warning]
-> In some coding languages using certain operators will change the variable type. For example if you use division on an integer in Python, variable type will change to a float to allow for potential decimal points.
+--
+
+> [!question] Quick Check What would `payRate` be equal to after running 
+> ```psuedocode
+> payRate = 24
+> ```
+> ```psuedocode
+> payRate += 2
+> ```
+> ```psuedocode
+> payRate -= 5
+> ``` 
+
+--
+
+###  Multiplication & Division
+
+- **`*`** Multiplication
+- **`/`** Division 
+	- In Python, dividing integers automatically converts the variable to a `float` to allow decimals
+
+
+---
 ## Functions
-A function is a type of **module** that is are prewritten to perform a specific task and can be called within a program to perform that task.
-- **Module:** A group of statements that exist within code
-In most coding languages functions do not run on their own but instead are defined in one section of the code and then called in another section when they are needed to be used.
-Functions are declared 3 main components:
-```mermaid
-flowchart TD
-	A[Function declaration keyword -in python this is def-]
-	B[The name of the function]
-	C[The parameters of the function if any and contained in parentheses]
-```
-- **Parameters:** The required input for a function. If a function uses variables that are declared outside the function then they must be included in the parameters. Even if the function has no parameters then the parentheses ( ) are still required.
 
-As an example we will create a function for the payroll psuedocode that we looked at last week
+A **function** is a prewritten **module** (group of statements) designed to perform a specific task when called.
+
+```mermaid
+flowchart LR
+	A[Declaration Keyword e.g. def] --> B[Function Name]
+	B --> C["Parameters (in parentheses)"]
+```
+
+- **Parameters:** Required inputs for a function. Parentheses `()` are always required, even if empty.
+    
+
+--
+
+### Function Example: Payroll
+
+**Defining the function:**
+
 ```
 def payRoll(hours, payRate):
 	float grossPay = hours * payRate
 	Display "The employee's gross pay is $" + grossPay
 ```
 
-The above function **payRoll** has the simple purpose of calculating the gross pay of an employee when given the hours they worked and the **payRate** of the employee and the function receives the parameters of hours and payRate when called.
+**Calling the function:**
 
-Calling a function is going to be different depending on the language you are programming in but it will generally involve stating the functions name and providing the parameters. To continue with our example
 ```
 payRoll(35, 19.55)
 ```
-In this example I have provided **35** as the number of **hours** and **19.55** as the **payRate** so the function will complete its task with those variables.
 
-> [!Important]
-> Notice in the def payRoll code that the **grossPay** variable was fully declared within the function. That means that each time this function is called it will create a new variable called grossPay to be used once and then not used again. It is very important to keep track of which variables in your program are **local** and which variables are not **local**
-> - **Local Variable:** A variable created inside a function (including function parameters) that can only be accessed within that function.
-> 
-> > [!Quiz]-
-> > In the following script there are 5 variables. Which variables are **local** and which ones are not **local**?
-> > ```
-> > float salary = 19.55
-> > str message = "The employee's gross pay is $"
->  >def payRoll(hours, payRate):
->  >	float grossPay = hours * payRate
->  >	Display message + payRate
->  >payRoll(35, salary)
-> > ```
+_Passes `35` as `hours` and `19.55` as `payRate`._
 
-#### Why use functions? What is Modularisation?
-##### Simpler Code
-A program's code tends to be simpler and easier to understand when it is broken down into modules. Several small modules are much easier to read than one long sequence of statements
-##### Code Reuse
-Modules also reduce the duplication of code within a program. If a specific operation or sequence of actions is performed multiple times in a program we can instead write a function that completes that operation and then just use the function multiple times.
-##### Better Testing and Editing
-When each task within a program is contained in its own module, testing and debugging becomes simpler. Programmers can test each module/function individually to determine whether it is correctly working. Furthermore when fixing errors in an operation that you do multiple times in a program you only need to fix 1 error rather than searching your program for each time it is used.
+--
 
+### Local vs. Non-Local Variables
+
+> [!important] Scope Matters! **Local Variable:** Created inside a function (including parameters) and can **only** be accessed within that function.
+
+**Spot the 5 variables below. Which are local?**
+
+```python
+float salary = 19.55
+str message = "The employee's gross pay is $"
+
+def payRoll(hours, payRate):
+	float grossPay = hours * payRate
+	Display message + grossPay
+
+payRoll(35, salary)
+```
+
+- **Local:** `hours`, `payRate`, `grossPay`
+- **Non-Local (Global):** `salary`, `message`
+
+--
+
+### Why Use Modularisation?
+
+1. **Simpler Code**
+    
+    - Several small modules are much easier to read than one giant sequence of statements.
+        
+2. **Code Reuse**
+    
+    - Write a function once and call it multiple times to avoid duplicating code.
+        
+3. **Better Testing and Editing**
+    
+    - Test modules individually and fix bugs in one place rather than hunting through the whole program.
+        
+
+---
 ## Classes
-A class is code that specified the variables and functions for a particular type of object. Think of a class like a "blueprint" for objects that will exist in your program. Like the blueprint for a house it serves a similar purpose. The blueprint is not a house, but it is a detailed description of a house and all the things a house needs to do. The blueprint will contain variables like number of rooms and paint colour. When we use the blueprint to build the actual house, we could say we are building the house described in the blueprints, we could make small adjustments to the blueprints, we could make a thousand identical houses from the same blueprint. 
+
+A **class** specifies the variables and functions for a particular type of object—acting like a **blueprint**.
+
+- A blueprint isn't a house, but it describes what a house has (rooms, paint colour) and does.
+    
+- You can build thousands of houses from one blueprint.
+    
 
 ![[houseClassExample1.png]]
 
-When you create a class you tell the program what variables to include as a part of the object
-```python
+--
+
+### Creating a Class & Object
+
+**1. Define the Class (Blueprint):**
+
+```
 class House:
 	int windows
 	int doors
@@ -141,14 +239,197 @@ class House:
 	bool hasStatues
 	bool hasGarden
 ```
-and when you create the object based on the class you inform what the variables will equal
-```python
+
+**2. Instantiate the Object:**
+
+```
 new House(4, 2, 4, true, false, false, false)
 ```
+
 ![[houseClassExample2.png]]
 
-![[Theory#Algorithm Design - Sequence]]
+---
+## Algorithm Design: Sequence
 
-![[Theory#Algorithm Design - Decisions]]
+If a set of instructions is executed in the exact order they appear (top to bottom), it is a **sequence**.
 
-![[Theory#Algorithm Design - Loops]]
+![[structuresSequenceDecisionLoop.jpeg|450]]
+
+--
+
+### Sequence in Everyday Life
+
+Each step must finish before the next begins:
+
+1. Get out of bed
+    
+2. Shower
+    
+3. Get dressed
+    
+4. Eat breakfast
+    
+5. Brush teeth
+    
+6. Leave house
+    
+
+![[sequenceRecipe.jpeg|350]]
+
+--
+
+### Sequence Flowchart: Making Hummus
+
+```mermaid
+flowchart TD
+	A[Place all ingredients in food processor] --> B[Cover and process until pureed]
+	B --> C[Serve with pita chips, warm pitas, or veggies]
+	C --> D[Store remaining hummus in fridge for up to 10 days]
+```
+
+---
+## Algorithm Design: Decisions
+
+**Decisions** (or _selection_) allow a program to take different paths depending on whether a **condition** is true or false.
+
+![[structuresSequenceDecisionLoop.jpeg|450]]
+
+--
+
+### Decision Structures
+
+#### `IF...THEN`
+
+```psuedocode
+IF <condition>
+THEN
+    <THEN block statements>
+```
+
+_Executes the block only if the condition is true._
+
+#### `IF...THEN...ELSE`
+
+```psuedocode
+IF <condition>
+THEN
+    <THEN block statements>
+ELSE
+    <ELSE block statements>
+```
+
+_Provides an alternative path if the condition is false._
+
+> **Example Condition:** `IF time > 3:30pm THEN go home`
+
+--
+
+### Example 1: Temperature Alert
+
+**Task:** Display temperature in **Red** if above $30^\circ\text{C}$, and **Blue** if below $30^\circ\text{C}$.
+
+|   |   |
+|---|---|
+|**Temperature**|**Output Colour**|
+|$> 30$|Red|
+|$< 30$|Blue|
+
+```mermaid
+flowchart TD
+	Start([Start]) --> Input[/Get temp from sensor/]
+	Input --> Q1{Temp > 30?}
+	Q1 -->|Yes| Red[/Display in RED/]
+	Q1 -->|No| Blue[/Display in BLUE/]
+	Red --> End([End])
+	Blue --> End
+```
+
+--
+
+### Example 2: Exam Grades
+
+|   |   |
+|---|---|
+|**Score**|**Grade**|
+|$> 90$|A|
+|$75 - 89$|B|
+|$55 - 74$|C|
+|$45 - 54$|D|
+|$\le 44$|E|
+
+--
+
+```mermaid
+flowchart TD
+	Start([Start]) --> Input[/Get Student Score/]
+	Input --> C1{Score > 90}
+	C1 -->|Yes| G1[/Grade = A/]
+	C1 -->|No| C2{Score >= 75}
+	C2 -->|Yes| G2[/Grade = B/]
+	C2 -->|No| C3{Score >= 55}
+	C3 -->|Yes| G3[/Grade = C/]
+	C3 -->|No| C4{Score >= 45}
+	C4 -->|Yes| G4[/Grade = D/]
+	C4 -->|No| G5[/Grade = E/]
+```
+
+---
+## Algorithm Design: Loops
+
+**Loops** allow a block of code to repeat multiple times—saving you from writing repetitive code.
+
+- Computers excel at repetition without making human errors.
+- Like decisions, loops rely heavily on **conditions**.
+- Watch: [Loops Video](https://youtu.be/2e0HmKTSq2k "null")
+- Reference: ![[Presentation-Loops.pdf]]
+    
+
+![[structuresSequenceDecisionLoop.jpeg|387]]
+
+--
+
+### While vs. Do...While Loops
+
+#### While Loop
+
+Condition is at the **top**. May run **0 or more** times.
+
+```mermaid
+flowchart TD
+	S([Start]) --> B[Put Bread in Toaster]
+	B --> Q{Toast Ready?}
+	Q -->|No| W[Watch Toaster]
+	W --> Q
+	Q -->|Yes| E[Eat Toast]
+	E --> End([End])
+```
+--
+#### Do...While Loop
+
+Condition is at the **bottom**. Always runs **at least once**.
+
+```mermaid
+flowchart TD
+	S([Start]) --> B[Put Bread in Toaster]
+	B --> W[Watch Toaster]
+	W --> Q{Toast Ready?}
+	Q -->|No| W
+	Q -->|Yes| E[Eat Toast]
+	E --> End([End])
+```
+
+--
+
+### For Loop
+
+A structured loop using a **Loop Control Variable** to determine exactly how many times the loop runs.
+
+```mermaid
+flowchart LR
+	S([Start]) --> Init[1. Init Control Variable]
+	Init --> Cond{2. End Condition Met?}
+	Cond -->|Yes| End([End])
+	Cond -->|No| Body[3. Body of Loop]
+	Body --> Upd[4. Update Variable]
+	Upd --> Cond
+```
