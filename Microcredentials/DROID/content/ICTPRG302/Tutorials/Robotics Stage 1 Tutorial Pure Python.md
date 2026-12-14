@@ -35,7 +35,7 @@ Follow the instructions here to [[Clone]] your [[Repository]]:
 ### Step 1: Set Up Your Project File & Provided Starter Boilerplate
 
 1. Open your cloned Git repository folder in **VS Code**.
-2. Create a new folder named `stage1_python` and inside it create a file named `telemetry_calc.py`.
+2. Create a file named `telemetry_calc.py`.
 3. Paste the **Provided Starter Boilerplate** below into `telemetry_calc.py`. Notice how the `get_menu_choice()` and `display_banner()` helper functions are already written for you so you can focus on core Python logic.
 
 ```python
