@@ -1,9 +1,9 @@
 ---
-theme: simple
-highlightTheme: zenburn
-css: css/holocronSlides.css
-isCurrent: false
+isCurrent: true
 needsUpdating: true
+competency:
+  - ICTPRG302
+css: css/holocronSlides.css
 ---
 
 # Programming Fundamentals

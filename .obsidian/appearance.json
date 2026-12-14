@@ -1,7 +1,7 @@
 {
   "accentColor": "#027e2d",
   "cssTheme": "Things",
-  "theme": "system",
+  "theme": "moonstone",
   "enabledCssSnippets": [
     "holocron"
   ],
