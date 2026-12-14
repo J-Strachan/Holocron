@@ -1,16 +1,9 @@
 ---
-theme: night
-transition: slide
-highlightTheme: monokai
-width: 1280
-height: 720
-margin: 0.35
-minScale: 0.2
-maxScale: 1.5
 isCurrent: true
 needsUpdating: true
 competency:
   - ICTPRG302
+css: css/holocronSlides.css
 ---
 
 # Programming Fundamentals
