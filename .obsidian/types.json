@@ -10,6 +10,7 @@
     "softwareVersion": "multitext",
     "For Jacob": "checkbox",
     "index": "number",
-    "competency": "multitext"
+    "competency": "multitext",
+    "subject": "multitext"
   }
 }
