@@ -63,7 +63,7 @@ int payRate = 18.75
 - **`str` (String):** A sequence of characters used to represent text (e.g., `"Hello"`).
     
 
---
+---
 ## Operators
 
 Throughout your program, you will make changes to the value of variables using mathematical operators.
@@ -86,7 +86,7 @@ flowchart LR
 payRate = 24
 ```
 
-> _"The pay rate now equals 24."_
+> "The pay rate is now equal to 24"
 
 --
 ### Addition & Subtraction
@@ -98,7 +98,7 @@ payRate += 2
 ```
 
 > [!hint]-
->This is exactly the same as stating the "THE PAY RATE NOW EQUALS ITSELF PLUS 2"
+>This is exactly the same as stating the "THE PAY RATE IS NOW EQUAL TO ITSELF PLUS 2"
 >This would have the same output as
 >```psuedocode
 >payRate = payRate + 2
@@ -130,6 +130,7 @@ payRate -= 5
 - **`*`** Multiplication
 - **`/`** Division 
 	- In Python, dividing integers automatically converts the variable to a `float` to allow decimals
+	- In other languages this is not the case. Errors may occur when Dividing an `int`
 
 
 ---
@@ -140,11 +141,28 @@ A **function** is a prewritten **module** (group of statements) designed to perf
 ```mermaid
 flowchart LR
 	A[Declaration Keyword e.g. def] --> B[Function Name]
-	B --> C["Parameters (in parentheses)"]
+	C[Return Data Type e.g. void] -->B
+	B --> D["Parameters (in parentheses)"]
 ```
 
 - **Parameters:** Required inputs for a function. Parentheses `()` are always required, even if empty.
-    
+
+--
+### Function structure examples
+In python:
+
+```python
+def payRoll(hours, payRate):
+```
+
+In c based languages:
+
+```cpp
+void payroll(hours, payRate){
+}
+```
+
+
 
 --
 
@@ -152,7 +170,7 @@ flowchart LR
 
 **Defining the function:**
 
-```
+```python
 def payRoll(hours, payRate):
 	float grossPay = hours * payRate
 	Display "The employee's gross pay is $" + grossPay
@@ -179,12 +197,14 @@ float salary = 19.55
 str message = "The employee's gross pay is $"
 
 def payRoll(hours, payRate):
+	Global message
 	float grossPay = hours * payRate
-	Display message + grossPay
+	print(message + grossPay)
 
 payRoll(35, salary)
 ```
 
+note:
 - **Local:** `hours`, `payRate`, `grossPay`
 - **Non-Local (Global):** `salary`, `message`
 
