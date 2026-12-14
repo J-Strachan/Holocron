@@ -19,13 +19,13 @@ subject:
 
 Before coding Stage 2, confirm the project requirements with your teacher ("required personnel") and record the agreed parameters in your portfolio README or worksheet:
 
-| Specification Item | Agreed Requirement | 
-| ----- | ----- | 
-| **Client / Required Personnel** | `[Teacher Name]` (Network Operations Lead) | 
-| **Target Input File (`/hosts.txt`)** | Comma-separated `HOSTNAME,IPV4_ADDRESS` lines stored in `LittleFS` flash (max 3 hosts). | 
-| **e-Paper Badge Output Fields** | Hostname (Size 2), IP Address (Size 1), `ONLINE`/`OFFLINE` State (Size 2), Alert Banner (Size 1). | 
-| **Alert Trigger Rules (`PC 3.2`)** | Critical alert if `GATEWAY` (index `0`) is offline; Warning if any other node is offline or DNS is selected. | 
-| **Coding Standards (`PC 1.2`)** | CamelCase variable/function names, `UPPER_SNAKE_CASE` constants, header block, and inline comments. | 
+| Specification Item                   | Agreed Requirement                                                                                           |     |
+| ------------------------------------ | ------------------------------------------------------------------------------------------------------------ | --- |
+| **Client / Required Personnel**      | `[Teacher Name]` (Network Operations Lead)                                                                   |     |
+| **Target Input File (`/hosts.txt`)** | Comma-separated `HOSTNAME,IPV4_ADDRESS` lines stored in `LittleFS` flash (max 3 hosts).                      |     |
+| **e-Paper Badge Output Fields**      | Hostname (Size 2), IP Address (Size 1), `ONLINE`/`OFFLINE` State (Size 2), Alert Banner (Size 1).            |     |
+| **Alert Trigger Rules (`PC 3.2`)**   | Critical alert if `GATEWAY` (index `0`) is offline; Warning if any other node is offline or DNS is selected. |     |
+| **Coding Standards (`PC 1.2`)**      | CamelCase variable/function names, `UPPER_SNAKE_CASE` constants, header block, and inline comments.          |     |
 
 ### Step 2: Document Your Pre-Code Algorithm (`PC 6.1`)
 

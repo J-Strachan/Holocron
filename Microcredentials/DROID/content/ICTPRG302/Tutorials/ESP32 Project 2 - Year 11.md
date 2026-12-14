@@ -1,7 +1,7 @@
 ---
 competency: ICTPRG302
 isCurrent: true
-needsUpdating: true
+needsUpdating: false
 subject:
   - 11 Networking
 ---
@@ -20,7 +20,14 @@ subject:
 ### Prerequisites
 
 * `Adafruit Feather ESP32` + `MiniTFT Joystick FeatherWing` + `Adafruit FeatherWing EPD` mounted on a FeatherWing Doubler/Tripler (with EPD `ECS` and `EDC` jumpered to `GPIO 15` and `GPIO 33`—check with your teacher).
+* [[ESP32 Project 1 - Year 11]] completed.
 * **Visual Studio Code** with the **PlatformIO IDE** extension installed.
+
+---
+
+### Step 0
+
+1. Clone the project - [[Networking 11 Project 2 - Clone Repository]]
 
 ---
 
@@ -34,8 +41,10 @@ Before writing code:
 
 ### Step 2: Create the PlatformIO Project & `platformio.ini`
 
-1. In **VS Code**, open **PIO Home** $\rightarrow$ **+ New Project**, name it `Stage2_NetBadge`, select **Board:** `Adafruit ESP32 Feather` (`featheresp32`), and click **Finish**.
-2. Open `platformio.ini` and update it to include `Adafruit EPD` and configure `LittleFS` as the default onboard flash filesystem:
+1. Open **VS Code**, click the File menu, then **Open Folder**.
+2. Navigate to the folder that you cloned the Project1 repository into.
+	1. Under Ubuntu, the project may be found under `~/Documents/Github/`
+3. Open `platformio.ini` and update it to include `Adafruit EPD` and configure `LittleFS` as the default onboard flash filesystem:
 
 ```ini
 [env:featheresp32]
@@ -64,7 +73,7 @@ Open `src/main.cpp` and paste in the **Provided Hardware & Flash Boilerplate**. 
 #include <LittleFS.h>
 #include <Adafruit_GFX.h>
 #include <Adafruit_ST7735.h>
-#include <Adafruit_TFTShield18.h>
+#include <Adafruit_miniTFTWing.h>
 #include "Adafruit_EPD.h"
 
 // ================= PROVIDED HARDWARE BOILERPLATE =================
@@ -74,15 +83,15 @@ Open `src/main.cpp` and paste in the **Provided Hardware & Flash Boilerplate**. 
 #define EPD_DC 33
 
 Adafruit_ST7735 tft = Adafruit_ST7735(TFT_CS, TFT_DC, -1);
-Adafruit_TFTShield18 ss;
+Adafruit_miniTFTWing ss;
 Adafruit_SSD1680 epd(250, 122, EPD_DC, -1, EPD_CS, -1, -1);
 
 String readInput() {
   uint32_t btn = ss.readButtons();
-  if (!(btn & TFTSHIELD_BUTTON_UP))   { delay(150); return "UP"; }
-  if (!(btn & TFTSHIELD_BUTTON_DOWN)) { delay(150); return "DOWN"; }
-  if (!(btn & TFTSHIELD_BUTTON_A))    { delay(200); return "A"; }
-  if (!(btn & TFTSHIELD_BUTTON_B))    { delay(250); return "B"; }
+  if (!(btn & TFTWING_BUTTON_UP))   { delay(150); return "UP"; }
+  if (!(btn & TFTWING_BUTTON_DOWN)) { delay(150); return "DOWN"; }
+  if (!(btn & TFTWING_BUTTON_A))    { delay(200); return "A"; }
+  if (!(btn & TFTWING_BUTTON_B))    { delay(250); return "B"; }
   return "NONE";
 }
 
@@ -118,7 +127,7 @@ void setupHardwareAndSeedFile() {
   }
   ss.begin();
   ss.tftReset();
-  ss.setBacklight(TFTSHIELD_BACKLIGHT_ON);
+  ss.setBacklight(TFTWING_BACKLIGHT_ON);
   tft.initR(INITR_MINI160x80);
   tft.setRotation(3);
   epd.begin();

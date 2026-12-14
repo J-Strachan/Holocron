@@ -1,15 +1,46 @@
 ---
-isCurrent: false
+isCurrent: true
 needsUpdating: false
 ---
 
-Click on the link to the GitHub Classroom assignment:
+Click on the following link to open the starter code for this project.
 
-> [!danger] Add link here.
+> [!danger] https://github.com/Lake-Tuggeranong-College/Droid-11Networking-Project2
+
+Click on `Use this template` and choose `Create New Repository`.
+
+![[githubCreateNewRepo.png]]
+
 
 Clone the repository to your computer using GitHub Desktop (or any method). Choose the newly created repository
 ![[repoClone.png]]
 
+Give the project a name.
+
+![[githubCreateNewRepoDetails.png]]
+
+Now you've created the fork, you can [[Clone]] the repository to your local device. You can do this by using *either*:
+- GitHub Command Line Interface (CLI), or
+- GitHub Desktop
+
+## GitHub CLI
+
+Using the URL of your repository, open a terminal window and enter the following command:
+
+```bash
+git clone <URL>
+```
+
+for instance:
+
+```bash
+git clone https://github.com/RyanCather/Droid-11Networking
+```
+
+![[githubCloneCLI.png]]
+
+
+## GitHub Desktop
 
 > [!info] Github desktop is the GUI interface to clone, commit, push etc repositories to and from Github that runs on your local computer.
 

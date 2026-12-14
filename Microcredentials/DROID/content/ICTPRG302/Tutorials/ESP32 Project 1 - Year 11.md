@@ -1,7 +1,7 @@
 ---
 competency: ICTPRG302
 isCurrent: true
-needsUpdating: true
+needsUpdating: false
 subject:
   - 11 Networking
 ---
@@ -24,14 +24,22 @@ subject:
 * **Visual Studio Code** with the **PlatformIO IDE** extension installed.
 
 ---
+### Step 0: Installing PlatformIO Extension
 
-### Step 1: Create a PlatformIO Project in VS Code
+1. **Open the Extensions view** Click the Extensions icon in the left sidebar, which looks like stacked squares, or press Ctrl+Shift+X on Windows and Linux, or Command+Shift+X on macOS.
+2. **Search for the extension** Type “PlatformIO” into the search bar.
+3. **Install the extension** Locate the official “PlatformIO IDE” extension and click the Install button.
+4. **Wait for the download** The installation process automatically downloads Python, PlatformIO Core, and the build tools. *This can take 5 to 15 minutes* depending on your internet connection, so do not close Visual Studio Code while it is working.
+5. **Reload Visual Studio Code** Once the installation finishes, a prompt will appear asking you to reload. Click Reload Now to restart the program.
+6. **Verify the installation** After reloading, a new PlatformIO icon—which looks like an alien head—will appear in the left sidebar. Click this icon to open the PlatformIO Home page and confirm the installation was successful.
 
-1. Open **VS Code**, click the **PlatformIO Alien Head icon** in the left Activity Bar, and select **PIO Home** $\rightarrow$ **Open** $\rightarrow$ **+ New Project**.
-2. Enter the following project settings and click **Finish**:
-   * **Name:** `Stage1_PortTool`
-   * **Board:** `Adafruit ESP32 Feather` (`featheresp32`)
-   * **Framework:** `Arduino`
+---
+
+### Step 1: Open Cloned Project
+
+1. Open **VS Code**, click the File menu, then **Open Folder**.
+2. Navigate to the folder that you cloned the Project1 repository into.
+	1. Under Ubuntu, the project may be found under `~/Documents/Github/`
 3. Once the project workspace opens, open `platformio.ini` in the Explorer sidebar and replace its contents with the configuration below so PlatformIO automatically downloads the required Adafruit libraries and sets the Serial Monitor speed:
 
 ```ini
@@ -48,6 +56,8 @@ lib_deps =
 
 4. Press `Ctrl + S` to save `platformio.ini` and wait for PlatformIO's bottom status bar to finish installing `lib_deps`.
 
+> [!note] This may take some time the first time this is performed.
+
 ---
 
 ### Step 2: Set Up the Starter Template in `src/main.cpp`
@@ -58,42 +68,51 @@ lib_deps =
 #include <Arduino.h>
 #include <Adafruit_GFX.h>
 #include <Adafruit_ST7735.h>
-#include <Adafruit_TFTShield18.h>
+#include <Adafruit_miniTFTWing.h>
 
 // ================= PROVIDED HARDWARE BOILERPLATE =================
 #define TFT_CS 14
 #define TFT_DC 32
 Adafruit_ST7735 tft = Adafruit_ST7735(TFT_CS, TFT_DC, -1);
-Adafruit_TFTShield18 ss;
+Adafruit_miniTFTWing ss;
 
 // Reads the joystick/buttons and returns a simple text command
 String readInput() {
   uint32_t btn = ss.readButtons();
-  if (!(btn & TFTSHIELD_BUTTON_UP))   { delay(150); return "UP"; }
-  if (!(btn & TFTSHIELD_BUTTON_DOWN)) { delay(150); return "DOWN"; }
-  if (!(btn & TFTSHIELD_BUTTON_A))    { delay(200); return "A"; }
+  if (!(btn & TFTWING_BUTTON_UP))   { delay(150); return "UP"; }
+  if (!(btn & TFTWING_BUTTON_DOWN)) { delay(150); return "DOWN"; }
+  if (!(btn & TFTWING_BUTTON_A))    { delay(200); return "A"; }
   return "NONE";
 }
 
-// Displays 3 lines of text cleanly on the MiniTFT screen
+// Displays 3 large-font lines cleanly on the 160x80 MiniTFT screen (max 13 chars/line)
 void showOnScreen(String line1, String line2, String line3) {
   tft.fillScreen(ST77XX_BLACK);
-  tft.setTextSize(1);
-  tft.setTextColor(ST77XX_CYAN);   tft.setCursor(5, 10); tft.println(line1);
-  tft.setTextColor(ST77XX_WHITE);  tft.setCursor(5, 32); tft.println(line2);
-  tft.setTextColor(ST77XX_GREEN);  tft.setCursor(5, 54); tft.println(line3);
+  tft.setTextWrap(false);
+  tft.setTextSize(2);
+  tft.setTextColor(ST77XX_CYAN);   tft.setCursor(4, 6);  tft.println(line1);
+  tft.setTextColor(ST77XX_WHITE);  tft.setCursor(4, 32); tft.println(line2);
+  tft.setTextColor(ST77XX_GREEN);  tft.setCursor(4, 58); tft.println(line3);
 }
 
 void setup() {
   Serial.begin(115200);
-  ss.begin();
+  if (!ss.begin()) {
+    Serial.println("seesaw couldn't be found!");
+    while (1) delay(10);
+  }
   ss.tftReset();
-  ss.setBacklight(TFTSHIELD_BACKLIGHT_ON);
+  ss.setBacklight(TFTWING_BACKLIGHT_ON);
   tft.initR(INITR_MINI160x80);
   tft.setRotation(3);
-  showOnScreen("PORT CHECKER", "Use UP / DOWN", "Press A to Jump");
+  showOnScreen("PORT TOOL", "UP/DN: Port", "A: Port 80");
+}
+
+// Empty loop() placeholder so the starter code compiles (you will complete this in Step 6)
+void loop() {
 }
 // =================================================================
+
 ```
 
 > [!example] Checkpoint 1
@@ -141,7 +160,7 @@ int currentPort = 22;
 
 ### Step 4: Write the Port Classification Function (`PC 2.1, 2.2, 3.1`)
 
-Write a function named `getServiceName(int port)` that uses `if / else if / else` selection statements to return the service protocol name for common ports (`21`, `22`, `53`, `80`, `443`).
+**Above `setup()`** Write a function named `getServiceName(int port)` that uses `if / else if / else` selection statements to return the service protocol name for common ports (`21`, `22`, `53`, `80`, `443`).
 
 ```cpp
 // Selection construct mapping port numbers to network services (PC 3.1)
@@ -193,12 +212,18 @@ String buildLevelBar(int port) {
   int blocks = map(port, MIN_PORT, MAX_PORT, 1, 10);
   
   // Local variable scoped only to this function (PC 2.3)
-  String bar = "";
-  for (int i = 0; i < blocks; i++) {
-    bar += "#";
+  String bar = "[";
+  for (int i = 0; i < 10; i++) {
+    if (i < blocks) {
+      bar += "#";
+    } else {
+      bar += "-";
+    }
   }
+  bar += "]";
   return bar;
 }
+
 ```
 
 #### Line-by-Line Breakdown
@@ -226,7 +251,7 @@ Complete `loop()` in `src/main.cpp` to poll the joystick, enforce the `MIN_PORT`
 ```cpp
 // Main control algorithm combining sequence, selection, and iteration (PC 4.1)
 void loop() {
-  String action = readInput();
+   String action = readInput();
 
   if (action == "UP" && currentPort < MAX_PORT) {
     currentPort++;
@@ -242,8 +267,8 @@ void loop() {
     String bar = buildLevelBar(currentPort);
     showOnScreen(
       "Port: " + String(currentPort),
-      "Svc:  " + service,
-      "Rng:  " + bar
+      "Svc: " + service,
+      bar
     );
   }
 }
