@@ -20,7 +20,7 @@ subject:
 ### Prerequisites
 
 * `Adafruit Feather ESP32` + `MiniTFT Joystick FeatherWing` + `Adafruit FeatherWing EPD` mounted on a FeatherWing Doubler/Tripler (with EPD `ECS` and `EDC` jumpered to `GPIO 15` and `GPIO 33`—check with your teacher).
-* [[ESP32 Project 1 - Year 11]] completed.
+* [[Networking Project 1 - Year 11]] completed.
 * **Visual Studio Code** with the **PlatformIO IDE** extension installed.
 
 ---
@@ -35,7 +35,7 @@ subject:
 
 Before writing code:
 1. Confirm the required fields on the e-Paper badge with your teacher ("required personnel"): **Hostname**, **IP Address**, **Online/Offline State**, and **Critical Alert Banner**.
-2. Complete your pre-code flowchart/pseudocode and test plan using the companion guide ([[ESP32 Project 2 Verification - Year 11]]).
+2. Complete your pre-code flowchart/pseudocode and test plan using the companion guide ([[Networking Project 2 Verification - Year 11]]).
 
 ---
 

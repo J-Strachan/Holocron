@@ -25,6 +25,13 @@ subject: Robotics
 
 ---
 
+### Step 0: Clone the repository
+
+Follow the instructions here to [[Clone]] your [[Repository]]:
+
+[[Robotics Project 1 - Clone Repository]]
+
+---
 ### Step 1: Set Up Your Project File & Provided Starter Boilerplate
 
 1. Open your cloned Git repository folder in **VS Code**.
