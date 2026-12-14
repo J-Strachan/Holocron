@@ -1,18 +1,10 @@
 ---
-theme: night
-transition: slide
-highlightTheme: monokai
-width: 1280
-height: 720
-margin: 0.3
-minScale: 0.2
-maxScale: 1.5
-isCurrent: true
+theme: simple
+highlightTheme: zenburn
+css: css/holocronSlides.css
+isCurrent: false
 needsUpdating: true
-competency:
-  - ICTICT213
 ---
-
 
 # Programming Fundamentals
 
