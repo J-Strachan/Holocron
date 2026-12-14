@@ -13,7 +13,6 @@ competency:
   - ICTPRG302
 ---
 
-
 # Programming Fundamentals
 
 ### Competency: ICTICT213
