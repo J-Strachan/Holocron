@@ -1,4 +1,6 @@
 ---
+theme: simple
+highlightTheme: zenburn
 isCurrent: true
 needsUpdating: true
 competency:
