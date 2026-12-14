@@ -50,7 +50,7 @@ By the end of this tutorial, you will have a working Python program where:
 
 Remember **Sequence**: computers execute instructions from top to bottom. First, we must import Pygame, turn it on, and set up our window dimensions using **Variables**.
 
-```
+```python
 import pygame
 
 # 1. Initialise Pygame and set up window
@@ -84,7 +84,7 @@ In your theory slides, a **Class** was compared to a house blueprint, and an **O
 
 Pygame has a built-in blueprint called `Rect` (Rectangle). Let's instantiate a `Rect` object for our player, and create a `bool` variable to control our game.
 
-```
+```python
 # 2. Main game loop variables
 player = pygame.Rect((300, 250, 10, 10))
 running = True
@@ -94,7 +94,7 @@ running = True
 
 ### Anatomy of the `player` Object
 
-```
+```mermaid
 flowchart LR
 	A["pygame.Rect(...)"] --> B["X Position: 300"]
 	A --> C["Y Position: 250"]
@@ -114,7 +114,7 @@ flowchart LR
 
 Games are just flipbooks—they draw a picture, erase it, move things slightly, and draw it again 60+ times a second. This requires a **`while` loop**.
 
-```
+```python
 # 3. The core game loop
 while running:
     # Handle window events (like clicking the 'X' button)
@@ -134,7 +134,7 @@ pygame.quit()
 
 Look closely at the indentation inside Step 3. We have **nested** structures here:
 
-```
+```mermaid
 flowchart TD
 	Start([Start]) --> While{"while running == True?"}
 	While -->|Yes| For["for each event in Pygame events"]
@@ -161,7 +161,7 @@ Remember **why we use modularisation**: simpler code, code reuse, and easier deb
 
 Instead of cramming all our drawing and movement code into the game loop, let's define two custom **Functions** near the top of our file (right after `screen = ...`).
 
-```
+```python
 # --- DEFINE CUSTOM FUNCTIONS ---
 
 def draw_player(surface, color, position):
@@ -172,7 +172,7 @@ def draw_player(surface, color, position):
 
 ### Understanding `draw_player`
 
-```
+```mermaid
 flowchart LR
 	A["def"] --> B["draw_player"]
 	B --> C["(surface, color, position)"]
@@ -194,7 +194,7 @@ flowchart LR
 
 Now let's write our second custom function right below `draw_player`. This function will check which keys are currently being held down and move the player accordingly.
 
-```
+```python
 def key_press(input):
     if input[pygame.K_w] == True:
         player.move_ip(0, -1)
@@ -230,7 +230,7 @@ def key_press(input):
 
 Defining a function doesn't run it—we have to **call** our functions inside our `while` loop! Update your `while running:` loop so it looks like this:
 
-```
+```python
 # 3. The core game loop
 while running:
     for event in pygame.event.get():
@@ -277,7 +277,7 @@ Look at the **Sequence** inside our loop:
 
 Compare your `main.py` against the full code below to check your indentation and spelling:
 
-```
+```python
 import pygame
 
 # 1. Initialise Pygame and set up window

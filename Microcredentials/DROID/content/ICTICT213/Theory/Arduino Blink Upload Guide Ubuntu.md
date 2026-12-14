@@ -2,7 +2,7 @@
 isCurrent: true
 needsUpdating: true
 competency:
-  - ICTPRG302
+  - ICTICT213
 ---
 
 
