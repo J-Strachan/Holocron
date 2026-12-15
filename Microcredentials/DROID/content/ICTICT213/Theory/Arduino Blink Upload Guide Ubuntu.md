@@ -70,7 +70,8 @@ By default on Ubuntu 26.04, standard user accounts do not have permission to wri
    ```bash
    sudo usermod -aG dialout $USER
    ```
-2. > [!warning] Troubleshooting `brltty` Serial Port Conflicts
+2. 
+>[!warning] Troubleshooting `brltty` Serial Port Conflicts
    > On Ubuntu, the `brltty` (Braille display) daemon frequently claims `CP210x` (Feather ESP32) or `CH340` USB-serial chips and disconnects them immediately. If `dmesg` shows `brltty` grabbing your port, stop the service:
    > ```bash
    > sudo systemctl stop brltty-udev.service
@@ -116,8 +117,9 @@ Choose **either** Option A (Arduino IDE) or Option B (VS Code) below to open the
 ### Option B: Using Visual Studio Code (VS Code)
 
 1. Open **VS Code** and ensure the **PlatformIO IDE** extension is installed from the Extensions sidebar (`Ctrl + Shift + X`).
+	1. Once it is installed ensure you reopen the extensions tab and click **restart extensions**
 2. **Create a New Project for Your Specific Board:**
-   * Open the **PlatformIO Home** tab, click **+ New Project**, and name it `BlinkTest`.
+   * Open the **PlatformIO Home** (ant icon on the left menu bar) tab, click **+ New Project**, and name it `BlinkTest`.
    * In the **Board** dropdown, search for and select your exact board:
      * **Arduino Uno:** `Arduino Uno` (`board = uno`, `platform = atmelavr`)
      * **Adafruit Feather RP2040:** `Adafruit Feather RP2040` (`board = adafruit_feather_rp2040`, `platform = raspberrypi`)
@@ -140,15 +142,15 @@ Choose **either** Option A (Arduino IDE) or Option B (VS Code) below to open the
      }
      ```
 4. **Verify Board & Serial Port Selection:**
-   * Check the bottom blue status bar in VS Code to confirm your selected board environment is active.
-   * Click the **Serial Port** selector icon (plug icon) on the bottom status bar and choose `/dev/ttyACM0` or `/dev/ttyUSB0` (or add `upload_port = /dev/ttyACM0` inside `platformio.ini`).
-5. **Upload & Verify:**
+   * Check the bottom status bar in VS Code to confirm your selected board environment is active. (if this cannot be seen, ensure you are not in restricted mode)
+   * Click the **Serial Monitor** selector icon (plug icon) on the bottom status bar and choose `/dev/ttyACM0` or `/dev/ttyUSB0` (or add `upload_port = /dev/ttyACM0` inside `platformio.ini`).
+4. **Upload & Verify:**
    * Click the **Upload** button (`→` arrow icon on the bottom status bar) or press `Ctrl + Alt + U`.
    * Confirm the terminal outputs `[SUCCESS]` and verify that the onboard LED blinks at 1-second intervals.
 
 ### Practical Observation Checklist & Summary
 
-> [!info] Live Assessment Observation (Criterion 3.3)
+> [!info] Live Assessment Observation (ICTICT213 - 2.6 & 3.3)
 > This task is assessed via **direct observation**. Call your assessor over once your board is connected and configured so they can observe the following items in real time:
 
 * **Observable Steps for Assessor Sign-Off:**
