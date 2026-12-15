@@ -32,29 +32,29 @@ Each cohort completes **two sequential 2-week projects** (4 weeks total) plus a 
 
 This matrix maps every Element and Performance Criterion (`1.1` through `6.5`) listed in the **VET Assessment Task – DROID.2 – ICTPRG302** document against **Project 1**, **Project 2**, and the **Verification / Testing / Observation** artefacts.
 
-| Element | Performance Criterion | Project 1 (Fundamentals) | Project 2 (Application) | Verification, Unit Tests & Observation |
-| :--- | :--- | :---: | :---: | :---: |
-| **1. Establish application task** | **1.1** Clarify task with required personnel | — | **Yes** | **Yes** (Step 1 Spec Table) |
-| | **1.2** Identify design specifications, programming standards and guidelines according to task requirements | — | **Yes** | **Yes** (Step 1 Spec & Style Rules) |
-| **2. Apply language syntax and layout** | **2.1** Apply basic language syntax rules | **Yes** | *(Reinforced)* | — |
-| | **2.2** Create code using language data types, operators and expressions | **Yes** | *(Reinforced)* | — |
-| | **2.3** Apply variables and variable scope | **Yes** | *(Reinforced)* | — |
-| | **2.4** Use program library functions | **Yes** | *(Reinforced)* | — |
-| | **2.5** Clarify meaning of code using commenting techniques | **Yes** | *(Reinforced)* | — |
-| **3. Apply control structures** | **3.1** Apply language syntax in sequence, selection and iteration constructs | **Yes** | *(Reinforced)* | — |
-| | **3.2** Create expressions in selection and iteration constructs using logical operators | — | **Yes** | **Yes** (`TC-02` Alert Test) |
-| **4. Code using standard programming algorithms** | **4.1** Develop algorithms using sequence, selection and iteration constructs | **Yes** | *(Reinforced)* | — |
-| | **4.2** Create and use data structures | — | **Yes** | — |
-| | **4.3** Code standard sequential access algorithms used in reading and writing text files | — | **Yes** | **Yes** (`TC-03` Log Verification) |
-| | **4.4** Apply string manipulation | — | **Yes** | **Yes** (`TC-04` Malformed Input Test) |
-| **5. Test code** | **5.1** Examine variable contents and use debugging techniques to detect and correct errors | — | **Yes** | **Yes** (Step 3 Observation / Trace) |
-| | **5.2** Create and conduct simple tests and confirm code meets design specification | — | — | **Yes** (Step 4 4-Case Test Plan) |
-| | **5.3** Document actions carried out and results of tests performed | — | — | **Yes** (Step 4 Test Results Table) |
-| **6. Create a simple application and seek feedback** | **6.1** Design an algorithm in response to basic program specifications | — | **Yes** | **Yes** (Step 2 Pre-Code Flowchart) |
-| | **6.2** Develop application to meet program specification | — | **Yes** | — |
-| | **6.3** Confirm application meets initial specifications | — | — | **Yes** (Step 4 Spec Confirmation) |
-| | **6.4** Present application to required personnel | — | **Yes** | **Yes** (Step 5 Live Demo) |
-| | **6.5** Obtain feedback and sign off from required personnel | — | **Yes** | **Yes** (Step 5 Assessor Sign-Off) |
+| Element                                              | Performance Criterion                                                                                       | Project 1 (Fundamentals) | Project 2 (Application) | Verification, Unit Tests & Observation |
+| :--------------------------------------------------- | :---------------------------------------------------------------------------------------------------------- | :----------------------: | :---------------------: | :------------------------------------: |
+| **1. Establish application task**                    | **1.1** Clarify task with required personnel                                                                |            —             |         **Yes**         |      **Yes** (Step 1 Spec Table)       |
+|                                                      | **1.2** Identify design specifications, programming standards and guidelines according to task requirements |            —             |         **Yes**         |  **Yes** (Step 1 Spec & Style Rules)   |
+| **2. Apply language syntax and layout**              | **2.1** Apply basic language syntax rules                                                                   |         **Yes**          |     *(Reinforced)*      |                   —                    |
+|                                                      | **2.2** Create code using language data types, operators and expressions                                    |         **Yes**          |     *(Reinforced)*      |                   —                    |
+|                                                      | **2.3** Apply variables and variable scope                                                                  |         **Yes**          |     *(Reinforced)*      |                   —                    |
+|                                                      | **2.4** Use program library functions                                                                       |         **Yes**          |     *(Reinforced)*      |                   —                    |
+|                                                      | **2.5** Clarify meaning of code using commenting techniques                                                 |         **Yes**          |     *(Reinforced)*      |                   —                    |
+| **3. Apply control structures**                      | **3.1** Apply language syntax in sequence, selection and iteration constructs                               |         **Yes**          |     *(Reinforced)*      |                   —                    |
+|                                                      | **3.2** Create expressions in selection and iteration constructs using logical operators                    |            —             |         **Yes**         |      **Yes** (`TC-02` Alert Test)      |
+| **4. Code using standard programming algorithms**    | **4.1** Develop algorithms using sequence, selection and iteration constructs                               |         **Yes**          |     *(Reinforced)*      |                   —                    |
+|                                                      | **4.2** Create and use data structures                                                                      |            —             |         **Yes**         |                   —                    |
+|                                                      | **4.3** Code standard sequential access algorithms used in reading and writing text files                   |            —             |         **Yes**         |   **Yes** (`TC-03` Log Verification)   |
+|                                                      | **4.4** Apply string manipulation                                                                           |            —             |         **Yes**         | **Yes** (`TC-04` Malformed Input Test) |
+| **5. Test code**                                     | **5.1** Examine variable contents and use debugging techniques to detect and correct errors                 |            —             |         **Yes**         |  **Yes** (Step 3 Observation / Trace)  |
+|                                                      | **5.2** Create and conduct simple tests and confirm code meets design specification                         |            —             |            —            |   **Yes** (Step 4 4-Case Test Plan)    |
+|                                                      | **5.3** Document actions carried out and results of tests performed                                         |            —             |            —            |  **Yes** (Step 4 Test Results Table)   |
+| **6. Create a simple application and seek feedback** | **6.1** Design an algorithm in response to basic program specifications                                     |            —             |         **Yes**         |  **Yes** (Step 2 Pre-Code Flowchart)   |
+|                                                      | **6.2** Develop application to meet program specification                                                   |            —             |         **Yes**         |                   —                    |
+|                                                      | **6.3** Confirm application meets initial specifications                                                    |            —             |            —            |   **Yes** (Step 4 Spec Confirmation)   |
+|                                                      | **6.4** Present application to required personnel                                                           |            —             |         **Yes**         |       **Yes** (Step 5 Live Demo)       |
+|                                                      | **6.5** Obtain feedback and sign off from required personnel                                                |            —             |         **Yes**         |   **Yes** (Step 5 Assessor Sign-Off)   |
 
 ---
 

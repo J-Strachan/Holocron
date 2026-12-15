@@ -29,6 +29,7 @@ subject:
         - **`Y` (Yellow LED):** `GPIO 11`
         - **`G` (Green LED):** `GPIO 10`
         - **`GND` (Ground):** `GND`
+    ![[adafruitESP32-S3ReverseTFTPinout.png]]
 3. **LEGO Assembly:** Build a physical LEGO City intersection mast and control kiosk using the provided LEGO Technic/System bricks so the **XC3720 Traffic Light Module** overlooks the roadway while the **ESP32-S3 Reverse TFT Feather** sits flush inside a roadside control box.
 ### Step 1: Clarify Specifications & Design Algorithm (`PC 1.1, 1.2, 6.1`)
 
