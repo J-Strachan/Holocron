@@ -115,7 +115,7 @@ nano setup.sh
 
 Type or paste the following script into the editor:
 
-```
+```bash
 #!/bin/bash
 
 # ==========================================
@@ -127,7 +127,7 @@ echo "   Starting Automated System Setup...     "
 echo "=========================================="
 
 # Step 1: Ask the user for confirmation before starting
-echo "This script will update your system and install htop, git, and neofetch."
+echo "This script will update your system and install required software packages."
 echo "Press [Enter] to continue, or [Ctrl + C] to cancel."
 read
 
@@ -148,11 +148,8 @@ echo "[4/4] Cleaning up temporary files..."
 sudo apt autoremove -y
 
 echo "=========================================="
-echo "   Setup Complete! Launching Neofetch...  "
+echo "            Setup Complete!               "
 echo "=========================================="
-
-# Run neofetch to show off the updated system!
-neofetch
 ```
 
 > [!DANGER]
